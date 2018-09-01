@@ -1,7 +1,7 @@
 [SOURCES]
 https://reactjs.org/docs/faq-internals.html
 
-The virtual DOM (VDOM) is a programming concept where an ideal, or “virtual”, representation of a UI is kept in memory and synced with the “real” DOM by a library such as ReactDOM. This process is called reconciliation.
+The virtual DOM (VDOM) is a programming concept where an ideal, or “virtual”, representation of a UI is kept in memory and synced with the “real” DOM by a library such as ReactDOM. This process is called [[Reconciliation]].
 
 React uses internal objects called **“fibers”** to hold additional information about the component tree.
 
