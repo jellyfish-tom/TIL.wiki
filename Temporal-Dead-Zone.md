@@ -1,0 +1,18 @@
+When a regular variable created using var is hoisted to the top of its scope, it’s initialized with the value undefined (as stated above), which is what allows us to be able to reference a normal variable before it has a value declared through assignment.
+
+console.log(x); // undefined
+var x = 10;
+because of hoisting it actully is like this:
+
+var x = undefined;
+console.log(x); // undefined
+x = 10;
+Variables declared with let are hoisted, but crucially, they are not automatically initialised with the value undefined, which means that the following code produces an error:
+
+console.log(x); // Uncaught ReferenceError: x is not defined
+let x = 10;
+to fix
+
+let x
+console.log(x); // Uncaught ReferenceError: x is not defined
+x = 10;
