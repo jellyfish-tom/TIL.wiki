@@ -10,3 +10,5 @@ https://github.com/thedaviddias/Front-End-Performance-Checklist
     - [[var/let/const]]
 - **CSS/Styling**
     - [[Optimizing performance]]
+- **App performace**
+    - [[Progressive Enhancement]]
