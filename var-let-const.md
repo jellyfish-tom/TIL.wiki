@@ -19,3 +19,4 @@ Variables declared with:
     - need to be immediately assigned with value (in declaration line)
     - can not be reassigned
     - doesnt make its value immutable (ex. you can change value of some key in object)
+    - can not be redeclared (another variable with same name within same scope can not be declared)
