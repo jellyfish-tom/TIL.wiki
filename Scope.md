@@ -1,3 +1,7 @@
+[SOURCES]
+
+http://javascriptissexy.com/understanding-es2015-in-depth-part-1-block-scope-with-let-and-const/
+
 The term **scope** describes an area in which variables and functions, or identifiers, can be accessed.
 
 JS have 3 kinds of scopes: 
