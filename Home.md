@@ -10,6 +10,7 @@ https://github.com/thedaviddias/Front-End-Performance-Checklist
     - [[var/let/const]]
 - **React**
     - [[Virtual DOM]]
+    - [[Reconciliation]]
 - **CSS/Styling**
     - [[Optimizing performance]]
 - **App performace**
