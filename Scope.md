@@ -11,7 +11,7 @@ JS have 3 kinds of scopes:
 
 Conditional expressions, such as if, for, and while statements, all use blocks to execute statements based on certain conditions.
 
-###Hoisting
+### Hoisting
 
 JavaScript has two phases: 
 - a parsing phase - where all of the code is read by the JavaScript engine, followed by an
