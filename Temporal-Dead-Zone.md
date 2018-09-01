@@ -14,7 +14,7 @@ Variables declared with let are hoisted, but crucially, they are not automatical
 console.log(x); // Uncaught ReferenceError: x is not defined
 let x = 10;
 ```
-This error is caused by the temporal dead zone (TDZ). The TDZ exists from the moment the scope is initialized to the moment the variable is declared. To fix the ReferenceError, we need to declare the variable before trying to access it:
+This error is caused by the **Temporal Dead Zone** (TDZ). The TDZ exists from the moment the scope is initialized to the moment the variable is declared. To fix the ReferenceError, we need to declare the variable before trying to access it:
 
 To fix
 ```javascript
