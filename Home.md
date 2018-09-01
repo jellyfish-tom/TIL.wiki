@@ -8,6 +8,8 @@ https://github.com/thedaviddias/Front-End-Performance-Checklist
     - [[Hoisting]]
     - [[Temporal Dead Zone]]
     - [[var/let/const]]
+- **React**
+    - [[Virtual DOM]]
 - **CSS/Styling**
     - [[Optimizing performance]]
 - **App performace**
