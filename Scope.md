@@ -1,4 +1,3 @@
-### Scope
 [SOURCES]
 * http://javascriptissexy.com/understanding-es2015-in-depth-part-1-block-scope-with-let-and-const/
 
