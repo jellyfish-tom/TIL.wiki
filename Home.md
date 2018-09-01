@@ -12,3 +12,4 @@ https://github.com/thedaviddias/Front-End-Performance-Checklist
     - [[Optimizing performance]]
 - **App performace**
     - [[Progressive Enhancement]]
+    - [[Graceful Degradation]]
