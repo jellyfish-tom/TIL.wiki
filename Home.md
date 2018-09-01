@@ -1,4 +1,4 @@
 # Programming
 - [[Javascript]]
     -  [[Scope]]
-    -  [[Scope#Hoisting]]
+    -  [[Hoisting]]
