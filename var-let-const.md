@@ -12,6 +12,9 @@ Variables declared with:
     - after hoisting are **NOT** assigned with value
     - can **NOT** be redeclared (another variable with same name within same scope can not be declared)
     - Temporal Dead Zone applies to them
+    - redeclaring with `let` something that has already been declared with `var` will also fail with:
+      Uncaught SyntaxError: Identifier 'x' has already been declared
+    
 
 - **const**:
     - have block scope
