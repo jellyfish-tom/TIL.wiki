@@ -1,4 +1,5 @@
 # Programming
 - **Javascript**
-    -  [[Scope]]
-    -  [[Hoisting]]
+    - [[Scope]]
+    - [[Hoisting]]
+    - [[Temporal Dead Zone]]
