@@ -1,7 +1,7 @@
 [SOURCES]
 https://css-tricks.com/using-feature-detection-to-write-css-with-cross-browser-support/
 
-# User Agent Detection (browser sniffing)[BAD PRACTICE]
+## User Agent Detection (browser sniffing)[BAD PRACTICE]
 
 It is usually done as follows:
 
@@ -25,7 +25,7 @@ So much so that **Internet Explorer stopped supporting Conditional Comments from
 
 Instead of User Agent Detection, we can check for feature support in browser.
 
-# Feature Detection
+## Feature Detection
 
 When we use feature detection, we are essentially doing the following:
 
@@ -52,7 +52,7 @@ ex.
 
 Bare in mind that **@supports** have it s own support (dough) matrix (it may not be supported in all browsers).
 
-# Modernizr
+## Modernizr
 
 You can also do CSS feature detection with Modernizr. External tool that does not rely on Browser API. It has its advantage (not relying on API), but also comes with a downside of using external tool in your project and 
 additional overhead to do something most browsers support out of the box through @supports. 
