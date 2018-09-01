@@ -1,8 +1,6 @@
 [SOURCES]
 * http://javascriptissexy.com/understanding-es2015-in-depth-part-1-block-scope-with-let-and-const/
 
-# Hoisting
-
 JavaScript has two phases: 
 - a parsing phase - where all of the code is read by the JavaScript engine, followed by an
     - memory allocation for variables
