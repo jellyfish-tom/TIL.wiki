@@ -1,3 +1,3 @@
 - Programming
-    - Javascript
+    - [[Javascript]]
          - [[Scope]]
