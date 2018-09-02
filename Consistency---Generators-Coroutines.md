@@ -2,13 +2,20 @@
 
 https://medium.freecodecamp.org/write-modern-asynchronous-javascript-using-promises-generators-and-coroutines-5fa9fe62cf74
 
-- callback hell - lets just forget about that shameful time
+Javascript tried to manage concurrency/asynchronus code for quite some time now. 
 
-CH was to be solved with Promises. 
-Id haven't actually worked. 
+1. Callbacks
 
-- promise hell - not really working that much better than callbacks
-- ES6/ES7 introduces async/await - that works. Asynchronous code looking and feeling like synchronous one. WIN.
+They lead to Callback Hell - lets just forget about that shameful time.
+Callback hell was to be solved with:
+
+2. Promises
+
+But it haven't actually worked as we ended up in Promises Hell and it wasnt really working that much better than callbacks. And ES6/ES7 introduces:
+
+3. Async/Await 
+
+That works - asynchronous code looking and feeling like synchronous one. = WIN
 
 and than come the:
 
