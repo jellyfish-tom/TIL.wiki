@@ -25,6 +25,22 @@ Generators are a great metaprogramming tool. They can be used for things like la
 
 However, **we wouldn’t want to use generators alone in production code because they forces us to reason about a process over time**. And each time we call next, we jump back to our generator like a GOTO statement.
 
+Syntax:
+```javascript
+function* generator(i) {
+  yield i;
+  yield i + 10;
+}
+
+var gen = generator(10);
+
+console.log(gen.next().value);
+// expected output: 10
+
+console.log(gen.next().value);
+// expected output: 20
+```
+
 Coroutines understand this and remedy this situation by wrapping a generator and abstracting away all of the complexity.
 
 **Coroutines allow us to yield our asynchronous functions one line at a time, making our code look synchronous.**
