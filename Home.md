@@ -1,7 +1,9 @@
 # Programming
-[ADDITIONAL SOURCES]
+## Additional Sources
 
 - https://github.com/thedaviddias/Front-End-Performance-Checklist
+
+## Notes
 
 - **Javascript**
     - [[Scope]]
