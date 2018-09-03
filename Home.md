@@ -8,7 +8,7 @@ https://github.com/thedaviddias/Front-End-Performance-Checklist
     - [[Hoisting]]
     - [[Temporal Dead Zone]]
     - [[var/let/const]]
-    - [[Consistency - Generators Coroutines]]
+    - [[Concurrency Generators Coroutines]]
 - **React**
     - [[Virtual DOM]]
     - [[Reconciliation]]
