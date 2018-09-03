@@ -1,8 +1,8 @@
+# Programming
 [ADDITIONAL SOURCES]
 
 - https://github.com/thedaviddias/Front-End-Performance-Checklist
 
-# Programming
 - **Javascript**
     - [[Scope]]
     - [[Hoisting]]
