@@ -66,3 +66,5 @@ function* crossBridge() {
 // blue
 // Wrong!
 ```
+
+However, often we wouldn’t want to use generators alone in production code because they forces us to reason about a process over time. And each time we call next, we jump back to our generator like a GOTO statement.
