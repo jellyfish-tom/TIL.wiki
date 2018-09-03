@@ -1,3 +1,6 @@
+[SOURCES]
+- https://medium.freecodecamp.org/write-modern-asynchronous-javascript-using-promises-generators-and-coroutines-5fa9fe62cf74
+
 Coroutines understand that generators may be hard to predict and reason about in production code and remedy this situation by wrapping a generator and abstracting away all of the complexity.
 
 **Coroutines allow us to yield our asynchronous functions one line at a time, making our code look synchronous.**
