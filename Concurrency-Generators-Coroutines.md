@@ -23,7 +23,7 @@ and than come the:
 
 Generators are a great metaprogramming tool. They can be used for things like lazy evaluation, iterating over memory intensive data sets and on-demand data processing from multiple data sources using a library like RxJs.
 
-However, we wouldn’t want to use generators alone in production code because they forces us to reason about a process over time. And each time we call next, we jump back to our generator like a GOTO statement.
+However, **we wouldn’t want to use generators alone in production code because they forces us to reason about a process over time**. And each time we call next, we jump back to our generator like a GOTO statement.
 
 Coroutines understand this and remedy this situation by wrapping a generator and abstracting away all of the complexity.
 
