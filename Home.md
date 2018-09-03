@@ -1,6 +1,6 @@
 [GLOBAL SOURCES]
 
-https://github.com/thedaviddias/Front-End-Performance-Checklist
+- https://github.com/thedaviddias/Front-End-Performance-Checklist
 
 # Programming
 - **Javascript**
