@@ -21,3 +21,4 @@
     - [[Progressive Enhancement]]
     - [[Graceful Degradation]]
 - **Browsers / Web dev.**
+    - [[Shadow DOM]]
