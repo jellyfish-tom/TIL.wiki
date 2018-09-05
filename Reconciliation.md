@@ -1,7 +1,17 @@
 [SOURCES]
 - https://reactjs.org/docs/reconciliation.html
+- https://www.codecademy.com/articles/react-virtual-dom
 
-This article explains the choices made in React’s “diffing” algorithm so that component updates are predictable while being fast enough for high-performance apps.
+Once the virtual DOM has updated, then React compares the virtual DOM with a virtual DOM snapshot that was taken right before the update.
+
+In summary, here's what happens when you try to update the DOM in React:
+
+1. The entire virtual DOM gets updated.
+2. The virtual DOM gets compared to what it looked like before you updated it. React figures out which objects have changed.
+3. The changed objects, and the changed objects only, get updated on the real DOM.
+4. Changes on the real DOM cause the screen to change.
+
+How React “diffing” (Reconciliation) algorithm works:
 
 1. When diffing two trees, React first compares the two root elements. Than reconciliation alg. goes deeper into tree.
 2. When it meets element/node of different type (ex. <img> instead of <div>), React will tear down the old tree and build the new tree from scratch. Full rebuild. 
