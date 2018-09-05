@@ -7,7 +7,7 @@ Part of the Web Components spec as proposed by W3C, which basically allows the e
 
 Example Shadow DOM Element:
 ```html
-<video width="300" height="150" />
+<video width="300" height="150"/>
 ```
 However, <video> actually encapsulates the following elements:
 
@@ -21,4 +21,5 @@ However, <video> actually encapsulates the following elements:
 
 So by using Shadow DOM, we're able to hide the implementation details of our web element, and only pass along necessary information to the sub-elements (i.e. height, width), which, perhaps confusingly, strongly resembles the ReactJS idiom of passing props to components.
 
-It does it all without tools or naming conventions, you can bundle CSS with markup, hide implementation details, and author self-contained components in vanilla (pure) JavaScript.
+It does it all without tools or naming conventions.
+You can bundle CSS with markup, hide implementation details, and author self-contained components in vanilla (pure) JavaScript.
