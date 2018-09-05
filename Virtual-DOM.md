@@ -23,5 +23,5 @@ React uses internal objects called **“fibers”** to hold additional informati
 
 No, they are different. The Shadow DOM is a browser technology designed primarily for scoping variables and CSS in web components. The virtual DOM is a concept implemented by libraries in JavaScript on top of browser APIs.
 
-### What is “React Fiber”?
+### What is [[React Fiber]]?
 Fiber is the new reconciliation engine in React 16. Its main goal is to enable incremental rendering of the virtual DOM. Read more.
