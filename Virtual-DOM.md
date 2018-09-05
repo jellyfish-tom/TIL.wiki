@@ -8,6 +8,15 @@ The virtual DOM (VDOM) is a programming concept where an ideal, or “virtual”
 
 Manipulating the DOM is slow. Manipulating the virtual DOM is much faster, because nothing gets drawn onscreen. Think of manipulating the virtual DOM as editing a blueprint, as opposed to moving rooms in an actual house.
 
+Once the virtual DOM has updated, then React compares the virtual DOM with a virtual DOM snapshot that was taken right before the update.
+
+In summary, here's what happens when you try to update the DOM in React:
+
+1. The entire virtual DOM gets updated.
+2. The virtual DOM gets compared to what it looked like before you updated it. React figures out which objects have changed.
+3. The changed objects, and the changed objects only, get updated on the real DOM.
+4. Changes on the real DOM cause the screen to change.
+
 React uses internal objects called **“fibers”** to hold additional information about the component tree.
 
 ### Is the Shadow DOM the same as the Virtual DOM?
