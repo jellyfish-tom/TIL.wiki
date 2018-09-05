@@ -15,6 +15,7 @@
 - **React**
     - [[Virtual DOM]]
     - [[Reconciliation]]
+    - [[React Fiber]]
 - **CSS/Styling**
     - [[Optimizing performance]]
 - **App performace**
