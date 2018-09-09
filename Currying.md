@@ -26,6 +26,10 @@ const y = curriedMultiply(1)(2);
 //or
 const multiplyByOne = curriedMultiply(1);
 const z = multiplyByOne(2);
+
+//and
+
+x === y === z //true, all have value 2
 ```
 
 
