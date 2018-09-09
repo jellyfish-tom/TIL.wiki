@@ -29,3 +29,4 @@
     - [[Serving multilang. page]]
 - **Browsers / Web dev.**
     - [[Shadow DOM]]
+    - [[Cookie, LocalStorage, SessionStorage]]
