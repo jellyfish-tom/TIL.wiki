@@ -15,7 +15,7 @@
     - [[Concurrency and Generators]]
     - [[Coroutines]]
     - [[Function Expression vs Function Statement]]
-    - [[Event Delegation vs Event Bubbling]]
+    - [[Event Delegation]]
     - [[call vs apply vs bind vs arrow function]]
 - **React**
     - [[Virtual DOM]]
