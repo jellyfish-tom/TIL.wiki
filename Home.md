@@ -38,3 +38,4 @@
 - **Browsers / Web dev.**
     - [[Shadow DOM]]
     - [[Cookie, LocalStorage, SessionStorage]]
+    - [[feature detection vs feature inference vs UA string]]
