@@ -1,7 +1,8 @@
 [SOURCES]
 - https://alligator.io/js/service-workers/
 
-Service Worker is a special kind of web worker. They are at the core of [[Progressive Web Apps]] (PWAs)
+Service Workers are browser feature that provide event-driven scripts that run independently of web pages. 
+They are at the core of [[Progressive Web Apps]] (PWAs)
 
 **Greatest Service Workers advantages are:**
 - offline access of website content
