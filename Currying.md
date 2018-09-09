@@ -16,15 +16,15 @@ function multiply(a, b) {
 const x = multiply(1, 2);
 
 //We can do this:
-function multiply(a) {
+function curriedMultiply(a) {
   return function(b) {
     return a * b;
   }
 }
 
-const y = multiply(1)(2);
+const y = curriedMultiply(1)(2);
 //or
-const multiplyByOne = multiply(1);
+const multiplyByOne = curriedMultiply(1);
 const z = multiplyByOne(2);
 ```
 
