@@ -12,6 +12,8 @@
     - [[Hoisting]]
     - [[Temporal Dead Zone]]
     - [[var/let/const]]
+    - [[Closure]]
+    - [[Currying]]
     - [[Concurrency and Generators]]
     - [[Coroutines]]
     - [[Function Expression vs Function Statement]]
