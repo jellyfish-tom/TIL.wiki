@@ -21,6 +21,7 @@
     - [[Event Delegation]]
     - [[call vs apply vs bind vs arrow function]]
     - [[Arrow function]]
+    - [[AJAX]]
 - **React**
     - [[Virtual DOM]]
     - [[Reconciliation]]
