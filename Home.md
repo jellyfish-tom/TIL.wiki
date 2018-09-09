@@ -12,6 +12,7 @@
     - [[var/let/const]]
     - [[Concurrency and Generators]]
     - [[Coroutines]]
+    - [[Function Expression vs Function Statement]]
 - **React**
     - [[Virtual DOM]]
     - [[Reconciliation]]
