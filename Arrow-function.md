@@ -1,3 +1,6 @@
+[SOURCES]
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
+
 Two factors influenced the introduction of arrow functions: 
 
 1. shorter functions
