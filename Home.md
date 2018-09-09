@@ -23,3 +23,4 @@
     - [[Graceful Degradation]]
 - **Browsers / Web dev.**
     - [[Shadow DOM]]
+    - [[Event Delegation vs Event Bubbling]]
