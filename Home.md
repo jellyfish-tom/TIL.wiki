@@ -26,5 +26,6 @@
 - **HTML**
     - [[DOCTYPE]]
     - [[data-* attributes]]
+    - [[Serving multilang. page]]
 - **Browsers / Web dev.**
     - [[Shadow DOM]]
