@@ -50,5 +50,7 @@
     - [[Event loop]]
     - [[Call stack vs Task queue]]
     - [[property vs attribute]]
+    - [[Service worker]]
+    - [[Web worker]]
 - **[[fizzbuzz]]**
    
