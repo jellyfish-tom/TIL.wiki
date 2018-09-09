@@ -29,6 +29,8 @@
     - [[Virtual DOM]]
     - [[Reconciliation]]
     - [[React Fiber]]
+    - [[HOC - Higher Order Component]]
+    - [[Function as Child Component]]
 - **CSS/Styling**
     - [[Optimizing performance]]
 - **App performace**
