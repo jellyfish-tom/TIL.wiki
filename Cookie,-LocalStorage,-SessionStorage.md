@@ -1,4 +1,4 @@
-[[SOURCES]]
+[SOURCES]
 - https://www.quora.com/What-is-the-difference-between-sessionstorage-localstorage-and-Cookies
 
 SessionStorage, LocalStorage and Cookies all are used to store data on the client side. 
