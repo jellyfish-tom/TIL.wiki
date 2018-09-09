@@ -8,6 +8,7 @@
 
 - **Javascript**
     - [[this]]
+    - [[Creating an object]]
     - [[Native vs Host vs User-defined objects]]
     - [[Scope]]
     - [[Hoisting]]
