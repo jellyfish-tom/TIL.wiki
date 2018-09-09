@@ -8,6 +8,7 @@
 
 - **Javascript**
     - [[this]]
+    - [[Native vs Host vs User-defined objects]]
     - [[Scope]]
     - [[Hoisting]]
     - [[Temporal Dead Zone]]
