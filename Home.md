@@ -42,5 +42,6 @@
     - [[Cookie, LocalStorage, SessionStorage]]
     - [[feature detection vs feature inference vs UA string]]
     - [[Event loop]]
+    - [[property vs attribute]]
 - **[[fizzbuzz]]**
    
