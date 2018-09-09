@@ -6,6 +6,7 @@
 ## Notes
 
 - **Javascript**
+    - [[this]]
     - [[Scope]]
     - [[Hoisting]]
     - [[Temporal Dead Zone]]
