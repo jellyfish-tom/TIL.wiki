@@ -24,6 +24,7 @@
     - [[AJAX]]
     - [[Event loop]]
     - [[Use Strict]]
+    - [[Call stack vs Task queue]]
 - **React**
     - [[Virtual DOM]]
     - [[Reconciliation]]
@@ -33,6 +34,7 @@
 - **App performace**
     - [[Progressive Enhancement]]
     - [[Graceful Degradation]]
+    - [[SPA more SEO friendly]]
 - **HTML**
     - [[DOCTYPE]]
     - [[data-* attributes]]
@@ -43,6 +45,7 @@
     - [[Cookie, LocalStorage, SessionStorage]]
     - [[feature detection vs feature inference vs UA string]]
     - [[Event loop]]
+    - [[Call stack vs Task queue]]
     - [[property vs attribute]]
 - **[[fizzbuzz]]**
    
