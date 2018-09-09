@@ -25,5 +25,6 @@
     - [[Graceful Degradation]]
 - **HTML**
     - [[DOCTYPE]]
+    - [[data-* attributes]]
 - **Browsers / Web dev.**
     - [[Shadow DOM]]
