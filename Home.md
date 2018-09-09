@@ -32,6 +32,8 @@
     - [[React Fiber]]
     - [[HOC - Higher Order Component]]
     - [[Function as Child Component]]
+    - [[Stateless Functional Component]]
+    - [[Pure Component]]
 - **CSS/Styling**
     - [[Optimizing performance]]
 - **App performace**
