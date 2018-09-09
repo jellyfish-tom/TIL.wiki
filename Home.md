@@ -27,6 +27,7 @@
     - [[DOCTYPE]]
     - [[data-* attributes]]
     - [[Serving multilang. page]]
+    - [[Script, Script defer, Script async]]
 - **Browsers / Web dev.**
     - [[Shadow DOM]]
     - [[Cookie, LocalStorage, SessionStorage]]
