@@ -52,5 +52,6 @@
     - [[property vs attribute]]
     - [[Service worker]]
     - [[Web worker]]
+    - [[Progressive Web Apps]]
 - **[[fizzbuzz]]**
    
