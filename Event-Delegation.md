@@ -3,13 +3,13 @@
 - https://www.youtube.com/watch?v=MY0UBGX2FtA
 - https://javascript.info/event-delegation
 
-### 1. Event Delegation vs Event Bubbling
-Capturing delegation and bubbling allow us to implement one of most powerful event handling patterns called event delegation.
+### 1. Event Capturing vs Event Bubbling
+Capturing and bubbling allow us to implement one of most powerful event handling patterns called event delegation.
 
-- delegation - event going **DOWN** the DOM tree
+- capturing - event going **DOWN** the DOM tree
 - bubbling - event going **UP** the DOM tree
 
-The idea is that if we have a lot of elements handled in a similar way, then instead of assigning a handler to each of them – we put a single handler on their common ancestor.
+Bubbling usage: the idea is that if we have a lot of elements handled in a similar way, then instead of assigning a handler to each of them – we put a single handler on their common ancestor.
 
 
 ### 1. Event.Target vs Event.CurrentTarget
