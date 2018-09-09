@@ -22,6 +22,7 @@
     - [[call vs apply vs bind vs arrow function]]
     - [[Arrow function]]
     - [[AJAX]]
+    - [[Event loop]]
 - **React**
     - [[Virtual DOM]]
     - [[Reconciliation]]
@@ -40,5 +41,6 @@
     - [[Shadow DOM]]
     - [[Cookie, LocalStorage, SessionStorage]]
     - [[feature detection vs feature inference vs UA string]]
+    - [[Event loop]]
 - **[[fizzbuzz]]**
    
