@@ -17,6 +17,7 @@
     - [[Function Expression vs Function Statement]]
     - [[Event Delegation]]
     - [[call vs apply vs bind vs arrow function]]
+    - [[Arrow function]]
 - **React**
     - [[Virtual DOM]]
     - [[Reconciliation]]
