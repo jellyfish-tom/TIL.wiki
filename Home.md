@@ -15,6 +15,7 @@
     - [[Coroutines]]
     - [[Function Expression vs Function Statement]]
     - [[Event Delegation vs Event Bubbling]]
+    - [[call vs apply vs bind vs arrow function]]
 - **React**
     - [[Virtual DOM]]
     - [[Reconciliation]]
