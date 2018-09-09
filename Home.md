@@ -13,6 +13,7 @@
     - [[Concurrency and Generators]]
     - [[Coroutines]]
     - [[Function Expression vs Function Statement]]
+    - [[Event Delegation vs Event Bubbling]]
 - **React**
     - [[Virtual DOM]]
     - [[Reconciliation]]
@@ -22,6 +23,7 @@
 - **App performace**
     - [[Progressive Enhancement]]
     - [[Graceful Degradation]]
+- **HTML**
+    - [[DOCTYPE]]
 - **Browsers / Web dev.**
     - [[Shadow DOM]]
-    - [[Event Delegation vs Event Bubbling]]
