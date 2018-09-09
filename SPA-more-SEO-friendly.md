@@ -4,7 +4,10 @@
 Before starting, please make sure you understand what google [requires]
 
 (https://developers.google.com/webmasters/ajax-crawling/?hl=iw&csw=1),
-particularly the use of *pretty* and *ugly* URLs.  Now lets see the implementation:
+particularly the use of *pretty* and *ugly* URLs.  
+
+Now lets see the implementation:
+
 ### Client Side <br/>
 On the client side you only have a single html page which interacts with the server dynamically via AJAX calls.  that's what SPA is about. All the `a` tags in the client side are created dynamically in my application, we'll later see how to make these links visible to google's bot in the server.  Each such `a` tag needs to be able to have a `pretty URL` in the `href` tag so that google's bot will crawl it.  You don't want the `href` part to be used when the client clicks on it (even though you do want the server to be able to parse it, we'll see that later), because we may not want a new page to load, only to make an AJAX call getting some data to be displayed in part of the page and change the URL via javascript (e.g. using HTML5 `pushstate` or with `Durandaljs`). So, we have both an `href` attribute for google as well as on `onclick` which does the job when the user clicks on the link.  Now, since I use `push-state` I don't want any `#` on the URL, so a typical `a` tag may look like this: <br/>
 `<a href="http://www.xyz.com/#!/category/subCategory/product111" onClick="loadProduct('category','subCategory','product111')>see product111...</a>`<br/><br/>
