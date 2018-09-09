@@ -23,6 +23,7 @@
     - [[Arrow function]]
     - [[AJAX]]
     - [[Event loop]]
+    - [[Use Strict]]
 - **React**
     - [[Virtual DOM]]
     - [[Reconciliation]]
