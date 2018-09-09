@@ -3,6 +3,8 @@
 
 A web worker is a JavaScript script executed from an HTML page that runs in the background, independently of user-interface scripts that may also have been executed from the same HTML page.
 
+The simplest use of web workers is for performing a computationally expensive task without interrupting the user interface.
+
 Web workers interact with the main document via **message passing**. The following code creates a Worker that will execute the JavaScript in the given file.
 ```javascript
 var worker = new Worker("worker_script.js");
