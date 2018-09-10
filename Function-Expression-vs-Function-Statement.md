@@ -1,11 +1,14 @@
 [SOURCES]
 - https://www.youtube.com/watch?v=MY0UBGX2FtA
+- https://javascriptweblog.wordpress.com/2010/07/06/function-declarations-vs-function-expressions/
 
-### Function Statement
-Just a definition
+### Function Statement / Function Declaration
+Just a declaration
 ```javascript
 function foo() {
 }
+
+*Function Declarations are officially prohibited within non-function blocks (such as if) . However all browsers allow them and interpret them in different ways.*
 ```
 ## Function Expression
 Any valid unit of code that resolves to a value.
