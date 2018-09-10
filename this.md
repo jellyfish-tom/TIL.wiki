@@ -14,13 +14,12 @@ Inside a function, the value of this depends on how the function is called.
 
 *A)* Not in strict mode
 
-    When code is not in strict mode, and when the value of `this` is not set by the `call`, `this`
-    will default to the global object, which is window in a browser.
+When code is not in strict mode, and when the value of `this` is not set by the `call`, `this`
+will default to the global object, which is window in a browser.
 
 *B)* Strict mode
-
-    In strict mode, however, the value of this remains at whatever it was set to when entering the execution 
-    context, so, in same (as in A) case, this will default to `undefined`
+In strict mode, however, the value of this remains at whatever it was set to when entering the execution 
+context, so, in same (as in A) case, this will default to `undefined`
 
 **- As an object method**
 
