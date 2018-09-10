@@ -7,9 +7,9 @@ Just a declaration
 ```javascript
 function foo() {
 }
-
-Function Declarations are officially prohibited within non-function blocks (such as if) . However all browsers allow them and interpret them in different ways.
 ```
+*Function Declarations are officially prohibited within non-function blocks (such as if) . However all browsers allow them and interpret them in different ways.*
+
 ## Function Expression
 Any valid unit of code that resolves to a value.
 So:
