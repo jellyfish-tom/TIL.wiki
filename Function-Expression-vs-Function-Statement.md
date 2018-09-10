@@ -4,7 +4,7 @@
 ### Function Statement
 Just a definition
 ```javascript
-function() {
+function foo() {
 }
 ```
 ## Function Expression
