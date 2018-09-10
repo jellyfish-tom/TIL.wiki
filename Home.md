@@ -26,6 +26,7 @@
     - [[Event loop]]
     - [[Use Strict]]
     - [[Call stack vs Task queue]]
+    - [[rest vs spread]]
 - **React**
     - [[Virtual DOM]]
     - [[Reconciliation]]
