@@ -12,7 +12,11 @@ Any valid unit of code that resolves to a value.
 So:
 definition + assignment
 ```javascript
-let foo = function() {
+let foo = function() { //using anonymous function
+}
+// it can be named also
+let foo = function bar() {
+    console.log("am confused");
 }
 ```
 ### IIFE (Immediately Invoked Function Expression)
