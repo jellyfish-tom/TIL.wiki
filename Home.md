@@ -35,6 +35,7 @@
     - [[Function as Child Component]]
     - [[Stateless Functional Component]]
     - [[Pure Component]]
+    - [[Component lifecycle]]
 - **CSS/Styling**
     - [[Optimizing performance]]
 - **App performace**
