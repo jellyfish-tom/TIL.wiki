@@ -37,6 +37,7 @@
     - [[Pure Component]]
     - [[Component lifecycle]]
     - [[Syntetic Events]]
+    - [[How PropTypes work internally]]
 - **CSS/Styling**
     - [[Optimizing performance]]
 - **App performace**
