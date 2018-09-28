@@ -1,5 +1,6 @@
 [SOURCES]
 - https://medium.com/front-end-hacking/javascript-event-loop-explained-4cd26af121d4
+- https://hackernoon.com/understanding-js-the-event-loop-959beae3ac40
 
 ### “How is JavaScript asynchronous and single-threaded ?”
 
@@ -34,6 +35,14 @@ main();
 //      B
 ```
 
+### Event Table / Event Queue / Call stack / Event Loop 
+
+***- Event Table -*** data structure that connects event with their callbacks / functions. It keeps track of events and sends them to the Event Queue
+
+***- Event Queue -*** it receives the function calls from the Event Table and it is queued by the Event Loop (only when Call Stack is empty)
+
+***- Call Stack -*** data structure which records the function calls, basically where in the program we are. If we call a function to execute , we push something on to the stack, and when we return from a function, we pop off the top of the stack.
+
 ### Important pieces also called "Dictionary"
 
 ***blocking statement*** - piece of code (statement) that executes on call stack (and hence, blocks it), preventing any other code from executing (instead of ex. being handed to browser, to execute in it, allowing other code to run)
@@ -42,3 +51,6 @@ main();
 
 ***web workers*** - they enable you to offload an expensive operation to a separate thread of execution, freeing up the main thread to do other things. Worker includes a separate message queue, event loop, and memory space independent from the original thread that instantiated it. Communication between the worker and the main thread is done via message passing, which looks very much like the traditional, evented code-examples we’ve already seen.
 
+### Tricks
+
+Want to hack stackOverflow error in JS that occured because of too many callbacks being runned? Wrap each callback in setTimeout. Each call will go through the event table and queue instead of directly piling up on the stack. 
