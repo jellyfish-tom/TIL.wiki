@@ -36,6 +36,7 @@
     - [[Stateless Functional Component]]
     - [[Pure Component]]
     - [[Component lifecycle]]
+    - [[Syntetic Events]]
 - **CSS/Styling**
     - [[Optimizing performance]]
 - **App performace**
