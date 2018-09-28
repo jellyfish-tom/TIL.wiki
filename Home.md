@@ -26,6 +26,7 @@
     - [[Event loop]]
     - [[Use Strict]]
     - [[rest vs spread]]
+    - [[Symbols]]
 - **React**
     - [[Virtual DOM]]
     - [[Reconciliation]]
