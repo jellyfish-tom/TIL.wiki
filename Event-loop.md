@@ -1,12 +1,13 @@
 [SOURCES]
 - https://medium.com/front-end-hacking/javascript-event-loop-explained-4cd26af121d4
 - https://hackernoon.com/understanding-js-the-event-loop-959beae3ac40
+- https://medium.com/@gaurav.pandvia/understanding-javascript-function-executions-tasks-event-loop-call-stack-more-part-1-5683dea1f5ec
 
 ### “How is JavaScript asynchronous and single-threaded ?”
 
 The short answer is that JavaScript language is single-threaded and the asynchronous behaviour is not part of the JavaScript language itself, rather they are built on top of the core JavaScript language in the browser (or the programming environment) and accessed through the browser APIs.
 
-***Heap*** - Objects are allocated in a heap which is just a name to denote a large mostly unstructured region of memory _(inner structure of JS)_
+***Heap*** - Objects are allocated in a heap which is just a name to denote a large mostly unstructured region of memory. All the memory allocation to variables and objects happens here _(inner structure of JS)_
 
 **Stack** - This represents the single thread provided for JavaScript code execution. Function calls form a stack of frames _(inner structure of JS)_
 
@@ -54,3 +55,5 @@ main();
 ### Tricks
 
 Want to hack stackOverflow error in JS that occured because of too many callbacks being runned? Wrap each callback in setTimeout. Each call will go through the event table and queue instead of directly piling up on the stack. 
+
+Max call stack size is 16000 frames
