@@ -62,4 +62,5 @@
 - **Network**
     - [[REST]]
     - [[SOAP]]
-   
+- **Methodologies**
+    - [[SOLID]]
