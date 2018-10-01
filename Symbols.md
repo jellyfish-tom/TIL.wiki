@@ -47,6 +47,6 @@ _Beware! Implementation of each vary from another, so always check how to implem
 
 ### What are `Symbols` good for
 
-1.  As a unique value where you’d probably normally use a String or Integer. Basically object key that will ***for sure*** be unique.
+1.  As a unique value where you’d probably normally use a String or Integer. Basically object key that will ***for sure*** be unique. (useful every time you work with shared objects, that are accessed by different clients and may already have properties you want to set on them, or will get iterated and adding anything may break some behaviors)
 
 2. A place to put metadata values in an Object (just remember, things stored under key made with `Symbol` will ***not be private***. So any other code can access/overwrite them by mistake)
