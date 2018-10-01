@@ -37,7 +37,7 @@
     - [[Pure Component]]
     - [[Component lifecycle]]
     - [[Syntetic Events]]
-    - [[PropTypes [FILL\]]]
+    - [[PropTypes [FILL] ]]
 - **CSS/Styling**
     - [[Optimizing performance]]
 - **App performace**
