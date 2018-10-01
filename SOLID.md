@@ -1,4 +1,5 @@
 [SOURCES]
+- https://stackify.com/dependency-inversion-principle/
 - https://en.wikipedia.org/wiki/Interface_segregation_principle
 - https://en.wikipedia.org/wiki/Dependency_inversion_principle
 
