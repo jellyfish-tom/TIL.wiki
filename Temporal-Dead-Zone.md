@@ -22,3 +22,16 @@ let x
 console.log(x); // Uncaught ReferenceError: x is not defined
 x = 10;
 ```
+
+Another example: 
+
+***IN ES6:***
+// Before block-scoped identifier: typeof => ReferenceError
+```javascript
+console.log(typeof tdzVariable === 'undefined'); // ReferenceError
+const tdzVariable = 'I am initialized.';
+```
+***IN ES5:***
+```javascript
+console.log(typeof undeclaredVariable === 'undefined'); // true
+```
