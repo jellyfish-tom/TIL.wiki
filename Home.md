@@ -27,6 +27,7 @@
     - [[Use Strict]]
     - [[rest vs spread]]
     - [[Symbols]]
+    - [[Mobx]]
 - **React**
     - [[Virtual DOM]]
     - [[Reconciliation]]
