@@ -41,3 +41,20 @@ Like so:
 ### Utilities
 
 ***fromPromise -*** “fromPromise” takes a thennable and returns an object with the properties `value`, `state` and `reason`. These properties are all observable and will update whenever the original promise moves to a different state. This makes it trivial to keep your UI up to date with the progress of a promise. 
+
+```javascript
+import {observer} from "mobx-react";
+import {fromPromise} from "mobx-utils";
+
+const Profile = observer(({ profile }) => {
+  switch(profile.state) {
+     case "pending": return <div>Loading...</div>
+     case "rejected": return <div>Failed to fetch profile: {profile.reason}</div>
+     case "fulfilled": return <div>Gotcha: {profile.value.displayName}</div>
+  }
+})
+
+const profileObservable = fromPromise(fetch("http://someurl/myProfile"))
+
+React.render(<Profile profile={profileObservable} />, document.body)
+```
