@@ -1,7 +1,7 @@
 [SOURCES]
 - https://medium.com/@mweststrate
 - https://github.com/mobxjs/mobx-utils
-- https://github.com/mobxjs/awesome-mobx   <- HUGE collection of everything awesome mobx
+- https://github.com/mobxjs/awesome-mobx   <- HUGE collection of everything-awesome-mobx
 
 ### Basic building blocks
 
