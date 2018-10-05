@@ -1,5 +1,6 @@
 [SOURCES]
 - https://medium.com/@mweststrate
+- https://github.com/mobxjs/mobx-utils
 
 ### Basic building blocks
 
@@ -39,6 +40,8 @@ Like so:
 ***MobX effectively turns your components into small stores***
 
 ### Utilities
+
+For nice collection of utils check here: https://github.com/mobxjs/mobx-utils
 
 ***fromPromise -*** “fromPromise” takes a thennable and returns an object with the properties `value`, `state` and `reason`. These properties are all observable and will update whenever the original promise moves to a different state. This makes it trivial to keep your UI up to date with the progress of a promise. 
 
