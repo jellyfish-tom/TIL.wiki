@@ -2,6 +2,7 @@
 - https://medium.com/@mweststrate
 - https://github.com/mobxjs/mobx-utils
 - https://github.com/mobxjs/awesome-mobx   <- HUGE collection of everything-awesome-mobx
+- https://alexhisen.gitbooks.io/mobx-recipes/content/ <- few nice hints of what and what not in MobX
 
 ### Basic building blocks
 
