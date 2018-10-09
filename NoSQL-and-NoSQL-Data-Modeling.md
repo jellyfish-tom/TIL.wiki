@@ -19,9 +19,9 @@
 Part of the reason there are so many different types of NoSQL databases lies in the [CAP Theorem aka Brewer's Theorem](https://en.wikipedia.org/wiki/CAP_theorem)
 
 The CAP theorem states you can provide only two out of the following three characteristics:
-- consistency
-- availability
-- partition tolerance
+- Consistency: Every read receives the most recent write or an error
+- Availability: Every request receives a response that is not an error
+- Partition tolerance: The system continues to operate despite an arbitrary number of messages being dropped (or delayed) by the network between nodes
 
 
 # NoSQL data modeling
