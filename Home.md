@@ -66,4 +66,4 @@
 - **Methodologies**
     - [[SOLID]]
 - **Databases**
-    - [[MongoDB]]
+    - [[NoSQL and NoSQL Data Modeling]]
