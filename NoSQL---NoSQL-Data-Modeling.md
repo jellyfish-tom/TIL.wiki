@@ -2,6 +2,27 @@
 - https://www.mongodb.com/blog/post/6-rules-of-thumb-for-mongodb-schema-design-part-1
 - https://www.mongodb.com/blog/post/6-rules-of-thumb-for-mongodb-schema-design-part-2
 - https://highlyscalable.wordpress.com/2012/03/01/nosql-data-modeling-techniques/    
+- https://www.infoworld.com/article/2617876/database/database-which-freaking-database-should-i-use.html
+
+# NoSQL - why?
+
+- NoSQL databases are easier to scale, as they are soft-schema and can easier evolve during lifespan of an 
+  application/client.
+- NoSQL DBs store embedded data better
+
+  Ex:
+  Document DBs store JSON in JSON in JSON in key-value architecture. 
+  Hence, data fetching is faster, as there is no need for JOINs on DB side. (this is why, when designing NoSQL DB 
+  you should ask "how am I going to fetch data" instead of "what shape my data has and how it relates with each 
+  other"
+
+Part of the reason there are so many different types of NoSQL databases lies in the [CAP Theorem aka Brewer's Theorem](https://en.wikipedia.org/wiki/CAP_theorem)
+
+The CAP theorem states you can provide only two out of the following three characteristics:
+- consistency
+- availability
+- partition tolerance
+
 
 # NoSQL data modeling
 
