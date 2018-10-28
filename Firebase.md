@@ -86,6 +86,8 @@ Promise.all([
 
 READING AUTOMIZED (EVENTS) 
 
+
+
 1. value
  This event type will be triggered every time the data changes and it will retrieve all the data including children.
 
@@ -101,6 +103,8 @@ playersRef.on("child_added", function(data, prevChildKey) {
    console.log("number: " + newPlayer.number);
    console.log("Previous Player: " + prevChildKey);
 });
+
+Most beginning Firebase users initially prefer the value event because it’s so easy to reason about; however, more sophisticated users tend to use child_added wherever possible, because child_added places less load on the server running your Firebase, so it scales better. Also, since child_added respects sort order, you don’t have to manually sort the data on your client.
 
 3. child_changed
 This event type is triggered when the data IN REFERENCE CHILD has changed.
@@ -187,3 +191,4 @@ Generally you can:
 - if you choose to duplicate your data here and there remember to always update it in all places. 
   Keeping track of it in some external documentation is probably a good idea, so you remember all relations.
 - application side joins
+- prefer 'child_added' event instead of 'value' event
