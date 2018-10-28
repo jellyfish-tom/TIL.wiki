@@ -1,6 +1,7 @@
 [SOURCES]
 - https://www.tutorialspoint.com/firebase
 - https://firebase.google.com/docs/database/web
+- https://howtofirebase.com/firebase-data-modeling-939585ade7f4
 
 # SAVING AND UPDATING DATA
 
