@@ -71,3 +71,6 @@
     - [[GraphQL]]
 - **Machine Learning**
     - [[Nomenclature aka Vocabulary]]
+- **Mobile/Hybrid development**
+    - [[Progressive Web Apps]]
+    - [[Ionic]]
