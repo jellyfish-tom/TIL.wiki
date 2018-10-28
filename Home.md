@@ -68,3 +68,6 @@
 - **Databases**
     - [[NoSQL and NoSQL Data Modeling]]
     - [[Firebase]]
+    - [[GraphQL]]
+- **Machine Learning**
+    - [[Nomenclature aka Vocabulary]]
