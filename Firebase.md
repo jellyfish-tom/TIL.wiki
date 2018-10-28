@@ -1,5 +1,6 @@
 [SOURCES]
 - https://www.tutorialspoint.com/firebase
+- https://firebase.google.com/docs/database/web
 
 # SAVING AND UPDATING DATA
 
@@ -161,3 +162,6 @@ Generally you can:
         alert("not connected");
     }
   });
+
+7. Support offline OOTB
+8. Do synchonous updates to many tables - in one query!
