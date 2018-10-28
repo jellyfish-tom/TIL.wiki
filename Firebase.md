@@ -71,6 +71,19 @@ ref.on("value", function(snapshot) {
    console.log("Error: " + error.code);
 });
 
+- Application side joins (you can query many sources at once [kinda])
+```javascript
+var userRef = ref.child(‘users/’ + userId);
+var userTransactionsRef = ref.child(‘transactions/’ + userId);
+Promise.all([
+ userRef.once(‘value’),
+ userTransactionsRef.once(‘value’)
+]).then(function (snaps) {
+ var user = snaps[0].val();
+ var userTransactions = snaps[1].val();
+});
+```
+
 READING AUTOMIZED (EVENTS) 
 
 1. value
@@ -173,3 +186,4 @@ Generally you can:
 - keep your data flat
 - if you choose to duplicate your data here and there remember to always update it in all places. 
   Keeping track of it in some external documentation is probably a good idea, so you remember all relations.
+- application side joins
