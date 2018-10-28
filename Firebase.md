@@ -165,3 +165,11 @@ Generally you can:
 
 7. Support offline OOTB
 8. Do synchonous updates to many tables - in one query!
+
+# Best practices
+
+- think about how will you query your data and structure it accordingly
+- avoid nesting data
+- keep your data flat
+- if you choose to duplicate your data here and there remember to always update it in all places. 
+  Keeping track of it in some external documentation is probably a good idea, so you remember all relations.
