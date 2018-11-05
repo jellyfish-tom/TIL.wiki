@@ -1,3 +1,5 @@
 - architecture and steps how to create module/page/service etc.
 - ng methods inside HTMLs and whole logic around that
-- data binding in angular
+- data binding in angula
+- how to compose views?
+- best practices in ionic/angular
