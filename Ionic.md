@@ -15,5 +15,11 @@ Lifecycle events are fired during various stages of navigation. They can be defi
 - architecture and steps how to create module/page/service etc.
 - ng methods inside HTMLs and whole logic around that
 - data binding in angular
-- how to compose views? modularize components - https://github.com/smukov/AvI/wiki/Ionic_Creating-Reusable-Layouts
+- how to compose views? modularize components:
+    - https://github.com/smukov/AvI/wiki/Ionic_Creating-Reusable-Layouts
+    - https://blog.angular-university.io/angular-viewchild/
+
+    If we want to write component initialization code that uses the references injected by @ViewChild, we need to 
+    do it inside the AfterViewInit lifecycle hook.
+
 - best practices in ionic/angular
