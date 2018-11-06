@@ -20,11 +20,12 @@ Lifecycle events are fired during various stages of navigation. They can be defi
     - https://blog.angular-university.io/angular-viewchild/
 
 ***@ViewChild***
-    With @ViewChild, we can inject any component or directive (or HTML element) present on the template of a given 
-    component onto the component itself.
 
-    If we want to write component initialization code that uses the references injected by @ViewChild, we need to 
-    do it inside the AfterViewInit lifecycle hook.
+With @ViewChild, we can inject any component or directive (or HTML element) present on the template of a given 
+component onto the component itself.
+
+If we want to write component initialization code that uses the references injected by @ViewChild, we need to 
+do it inside the AfterViewInit lifecycle hook.
 
     ```javascript
     export class AppComponent implements  AfterViewInit {
