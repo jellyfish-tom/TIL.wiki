@@ -22,4 +22,19 @@ Lifecycle events are fired during various stages of navigation. They can be defi
     If we want to write component initialization code that uses the references injected by @ViewChild, we need to 
     do it inside the AfterViewInit lifecycle hook.
 
+    ```javascript
+    export class AppComponent implements  AfterViewInit {
+      .....
+    
+      @ViewChild(ColorSampleComponent)
+      primarySampleComponent: ColorSampleComponent;
+
+      ngAfterViewInit() {
+        console.log('Values on ngAfterViewInit():');
+        console.log("primaryColorSample:", this.primarySampleComponent);
+      }  
+      .....
+    }
+    ```
+
 - best practices in ionic/angular
