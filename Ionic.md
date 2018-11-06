@@ -27,7 +27,7 @@ component onto the component itself.
 If we want to write component initialization code that uses the references injected by @ViewChild, we need to 
 do it inside the AfterViewInit lifecycle hook.
 
-    ```javascript
+```javascript
     export class AppComponent implements  AfterViewInit {
       .....
     
@@ -40,6 +40,6 @@ do it inside the AfterViewInit lifecycle hook.
       }  
       .....
     }
-    ```
+```
 
 - best practices in ionic/angular
