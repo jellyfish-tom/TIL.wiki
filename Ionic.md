@@ -12,6 +12,9 @@ Lifecycle events are fired during various stages of navigation. They can be defi
 
 =====================
 
+
+https://code-maze.com/angular-best-practices/
+
 - architecture and steps how to create module/page/service etc.
     - https://angular.io/guide/architecture
 - ng methods inside HTMLs and whole logic around that
