@@ -65,6 +65,7 @@
     - [[SOAP]]
 - **Methodologies**
     - [[SOLID]]
+    - [[Reactive Programming]]
 - **Databases**
     - [[NoSQL and NoSQL Data Modeling]]
     - [[Firebase]]
