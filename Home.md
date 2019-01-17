@@ -74,5 +74,8 @@
 - **Mobile/Hybrid development**
     - [[Progressive Web Apps]]
     - [[Ionic]]
+- **Angular**
+    - 
 - **RxJS**
     - [[Piping all the things]]
+    - [[Debugging]]
