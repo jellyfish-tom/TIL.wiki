@@ -71,6 +71,7 @@
     - [[NoSQL and NoSQL Data Modeling]]
     - [[Firebase]]
     - [[GraphQL]]
+    - [[High Performance SQL]]
 - **Machine Learning**
     - [[Nomenclature aka Vocabulary]]
 - **Mobile/Hybrid development**
