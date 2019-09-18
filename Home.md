@@ -59,11 +59,11 @@
     - [[Web worker]]
     - [[Service worker]]
     - [[Progressive Web Apps]]
+    - [[BSON]]
 - **[[fizzbuzz]]**
 - **Network**
     - [[REST]]
     - [[SOAP]]
-    - [[BSON]]
 - **Methodologies**
     - [[SOLID]]
     - [[Reactive Programming]]
