@@ -45,6 +45,7 @@
     - [[Progressive Enhancement]]
     - [[Graceful Degradation]]
     - [[SPA more SEO friendly]]
+    - [[Testing Code]]
 - **HTML**
     - [[DOCTYPE]]
     - [[data-* attributes]]
