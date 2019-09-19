@@ -1,6 +1,9 @@
 [SOURCES]
 - https://medium.com/@rlynjb/js-interview-question-what-is-a-closure-and-how-why-would-you-use-one-b6fd45ea95f6
 - https://blog.carbonfive.com/2013/10/27/the-javascript-event-loop-explained/
+- https://medium.com/@nickbalestra/javascripts-lexical-scope-hoisting-and-closures-without-mystery-c2324681d4be
+
+Closure is when a function is able to remember and access its lexical scope even when that function is executing outside its lexical scope.
 
 Closures are inner functions inside of an outer function. They have their own local scope and has access to outer function’s scope, parameters (but NOT arguments object), and they also have access to global variables.
 
