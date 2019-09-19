@@ -12,4 +12,4 @@ Closures maintain access to the environment in which they were created, even tho
 This is how Closures work. 
 1. After its outer function has been executed and has returned a value, closures can still get executed/called.
 2. Closures store references to the outer function’s variable, hence, we will always have access to the updated values of outer function’s variables.
-3. Since we have access to the updated values of outer function’s variables. We will have issue/bugs when a variable changes via `for loop`, but this can be fixed by using `IIFE, Immediately Invoked Function Expression`.
+3. Since we have access to the updated values of outer function’s variables. We will have issue/bugs when a variable changes via `for loop`, but this can be fixed by using [[IIFE - Immediately Invoked Function Expression]].
