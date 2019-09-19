@@ -15,6 +15,7 @@
     - [[Temporal Dead Zone]]
     - [[var/let/const]]
     - [[Closure]]
+    - [[IIFE - Immediately Invoked Function Expression]]
     - [[Currying]]
     - [[Concurrency and Generators]]
     - [[Coroutines]]
