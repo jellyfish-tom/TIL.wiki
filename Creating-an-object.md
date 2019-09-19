@@ -13,7 +13,7 @@ This method creates a new object extending the prototype object passed as a para
 var b = {};
 This is equivalent to Object.create(null) method, using a null prototype as an argument.
 
-**4. Using a function constructor **
+**4. Using a function constructor**
 
 var Obj = function(name) {
   this.name = name
