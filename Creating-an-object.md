@@ -8,7 +8,7 @@ This is the simplest way to create an empty object. I believe it is now discoura
 var a = Object.create(null);
 This method creates a new object extending the prototype object passed as a parameter.
 
-**3. Using the bracket's syntactig sugar:**
+**3. Using the bracket's syntactic sugar:**
 
 var b = {};
 This is equivalent to Object.create(null) method, using a null prototype as an argument.
