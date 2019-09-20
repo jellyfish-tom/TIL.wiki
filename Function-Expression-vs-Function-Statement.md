@@ -22,6 +22,24 @@ let foo = function bar() {
     console.log("am confused");
 }
 ```
+### Function Declaraiton vs Function Expression
+
+- Example: Function Expression
+```javascript
+alert(foo()); // ERROR! foo wasn't loaded yet
+var foo = function() { return 5; }
+```
+
+- Example: Function Declaration
+```javascript
+alert(foo()); // Alerts 5. Declarations are loaded before any code can run.
+function foo() { return 5; }
+```
+
+Function declarations load before any code is executed while Function expressions load only when the interpreter reaches that line of code.
+
+Similar to the var statement, function declarations are hoisted to the top of other code. Function expressions aren’t hoisted, which allows them to retain a copy of the local variables from the scope where they were defined.
+
 ### IIFE (Immediately Invoked Function Expression)
 
 Code that is defined and immediately runned in oneliner, without syntactic separation between definition and call.
