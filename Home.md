@@ -40,6 +40,9 @@
     - [[Component lifecycle]]
     - [[Syntetic Events]]
     - [[PropTypes [FILL] ]]
+    - [[Redux Sagas]]
+    - [[Hooks]]
+    - [[React VR]]
 - **CSS/Styling**
     - [[Optimizing performance]]
 - **App performace**
