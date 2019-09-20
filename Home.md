@@ -74,6 +74,7 @@
     - [[Firebase]]
     - [[GraphQL]]
     - [[High Performance SQL]]
+    - [[Normalization]]
 - **Machine Learning**
     - [[Nomenclature aka Vocabulary]]
 - **Mobile/Hybrid development**
