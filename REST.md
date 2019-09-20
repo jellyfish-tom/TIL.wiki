@@ -34,6 +34,9 @@ A `PUT` request is used when you wish to create or update the resource identifie
 **PATCH**
 `PATCH` method is a request method supported by the HTTP protocol for making partial changes to an existing resource. The PATCH method provides an entity containing a list of changes to be applied to the resource requested using the HTTP URI. The list of changes are supplied in the form of a PATCH document.
 
+**OPTIONS**
+`OPTIONS` method allows the client to determine the options and/or requirements associated with a resource, or the capabilities of a server, without implying a resource action or initiating a resource retrieval
+
 In simple words it mostly is used to *create* entities on the server.
 
 ### REST advantages
