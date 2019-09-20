@@ -31,6 +31,9 @@ A `PUT` request is used when you wish to create or update the resource identifie
 **POST**
 `POST` is used when the processing you wish to happen on the server should be repeated, if the POST request is repeated (that is, they are not idempotent; more on that below). In addition, POST requests should cause processing of the request body as a subordinate of the URL you are posting to.
 
+**PATCH**
+The PATCH method is a request method supported by the HTTP protocol for making partial changes to an existing resource. The PATCH method provides an entity containing a list of changes to be applied to the resource requested using the HTTP URI. The list of changes are supplied in the form of a PATCH document.
+
 In simple words it mostly is used to *create* entities on the server.
 
 ### REST advantages
