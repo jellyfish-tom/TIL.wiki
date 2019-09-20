@@ -48,7 +48,7 @@ main();
 
 ***blocking statement*** - piece of code (statement) that executes on call stack (and hence, blocks it), preventing any other code from executing (instead of ex. being handed to browser, to execute in it, allowing other code to run)
 
-***tick*** - on run of event loop (one pool to call stack)
+***tick*** - one run of event loop (one pool to call stack)
 
 ***web workers*** - they enable you to offload an expensive operation to a separate thread of execution, freeing up the main thread to do other things. Worker includes a separate message queue, event loop, and memory space independent from the original thread that instantiated it. Communication between the worker and the main thread is done via message passing, which looks very much like the traditional, evented code-examples we’ve already seen.
 
