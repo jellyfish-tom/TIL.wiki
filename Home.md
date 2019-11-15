@@ -30,6 +30,7 @@
     - [[Symbols]]
     - [[Mobx]]
 - **React**
+    - [[React basics]]
     - [[Virtual DOM]]
     - [[Reconciliation]]
     - [[React Fiber]]
