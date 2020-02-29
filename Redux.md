@@ -25,12 +25,18 @@ In order to specify how the state tree is transformed by actions, you need pure 
 
 ## Differences of Redux and Flux architectures
 
-                   Flux 						Redux
+                   Flux 				
+1. The Store contains state and change logic           
+2. There are multiple stores		                
+3. All the stores are disconnected and flat		
+4. Has singleton dispatcher				
+5. React components subscribe to the store		
+6. State is mutable	
 
-1. The Store contains state and change logic	        1. Store and change logic are separate
-2. There are multiple stores		                2. There is only one store
-3. All the stores are disconnected and flat		3. Single store with hierarchical reducers
-4. Has singleton dispatcher				4. No concept of dispatcher
-5. React components subscribe to the store		5. Container components utilize connect
-6. State is mutable	6. State is immutable
-
+		   Redux
+1. Store and change logic are separate
+2. There is only one store
+3. Single store with hierarchical reducers
+4. No concept of dispatcher
+5. Container components utilize connect
+6. State is immutable
