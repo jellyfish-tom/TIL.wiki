@@ -1,3 +1,6 @@
+[SOURCES]
+- https://redux-saga.js.org/
+
 ## What is Redux Saga
 Basically better Redux Thunk - lib to make async actions and side effects prettier and more DRY to implement.
 ## 
