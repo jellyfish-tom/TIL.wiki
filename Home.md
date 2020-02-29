@@ -44,7 +44,7 @@
     - [[PropTypes]]
     - [[Ref]]
     - [[Redux]]
-    - [[Redux Saga]]
+    - [[Redux Sagas]]
     - [[Redux Thunk]]
     - [[Render Props]]
     - [[Hooks]]
