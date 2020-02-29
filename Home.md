@@ -34,6 +34,7 @@
     - [[Virtual DOM]]
     - [[Reconciliation]]
     - [[React Fiber]]
+    - [[Controlled and Uncontrolled elements]]
     - [[HOC - Higher Order Component]]
     - [[Function as Child Component]]
     - [[Stateless Functional Component]]
