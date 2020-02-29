@@ -19,6 +19,7 @@ When a component’s props or state change, React decides whether an actual DOM 
 Even though React only updates the changed DOM nodes, re-rendering still takes some time. In many cases it’s not a problem, but if the slowdown is noticeable, you can speed all of this up by overriding the lifecycle function shouldComponentUpdate, which is triggered before the re-rendering process starts. The default implementation of this function returns true, leaving React to perform the update.
 
 **In most cases, instead of writing shouldComponentUpdate() by hand, you can inherit from React.PureComponent.**
+
 **It is equivalent to implementing shouldComponentUpdate() with a shallow comparison of current and previous props and state.**
 
 
