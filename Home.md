@@ -45,6 +45,7 @@
     - [[Redux Sagas]]
     - [[Render Props]]
     - [[Hooks]]
+    - [[Lazy and Suspense]]
     - [[React VR]]
 - **CSS/Styling**
     - [[Optimizing performance]]
