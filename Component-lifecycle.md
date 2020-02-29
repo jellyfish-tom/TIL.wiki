@@ -10,6 +10,18 @@ Some of the most important lifecycle methods are:
 6. componentDidUpdate() – Called immediately after rendering takes place.
 7. componentWillUnmount() – Called after the component is unmounted from the DOM. It is used to clear up the memory spaces.
 
+## Should Component Update
+
+React builds and maintains an internal representation of the rendered UI. It includes the React elements you return from your components. This representation lets React avoid creating DOM nodes and accessing existing ones beyond necessity, as that can be slower than operations on JavaScript objects. Sometimes it is referred to as a “virtual DOM”, but it works the same way on React Native.
+
+When a component’s props or state change, React decides whether an actual DOM update is necessary by comparing the newly returned element with the previously rendered one. When they are not equal, React will update the DOM.
+
+Even though React only updates the changed DOM nodes, re-rendering still takes some time. In many cases it’s not a problem, but if the slowdown is noticeable, you can speed all of this up by overriding the lifecycle function shouldComponentUpdate, which is triggered before the re-rendering process starts. The default implementation of this function returns true, leaving React to perform the update.
+
+In most cases, instead of writing shouldComponentUpdate() by hand, you can inherit from **** React.PureComponent.  ****
+**** It is equivalent to implementing shouldComponentUpdate() with a shallow comparison of current and previous props and state. ****
+
+
 ## Phases of React Component Lifecycle
 There are three different phases of React component’s lifecycle:
 
