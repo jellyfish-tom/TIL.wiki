@@ -42,6 +42,7 @@
     - [[Synthetic Events]]
     - [[PropTypes [FILL] ]]
     - [[Redux Sagas]]
+    - [[Render Props]]
     - [[Hooks]]
     - [[React VR]]
 - **CSS/Styling**
