@@ -45,6 +45,7 @@
     - [[Ref]]
     - [[Redux]]
     - [[Redux Sagas]]
+    - [[Redux Thunk]]
     - [[Render Props]]
     - [[Hooks]]
     - [[Lazy and Suspense]]
