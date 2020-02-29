@@ -70,6 +70,7 @@
     - [[Service worker]]
     - [[Progressive Web Apps]]
     - [[BSON]]
+    - [[Flux]]
 - **[[fizzbuzz]]**
 - **Network**
     - [[REST]]
