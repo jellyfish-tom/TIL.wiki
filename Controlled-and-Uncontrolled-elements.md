@@ -1,5 +1,3 @@
-## Controlled vs Uncontrolled elements
-
 ### Controlled Components										
 1. They do not maintain their own state						
 2. Data is controlled by the parent component				
