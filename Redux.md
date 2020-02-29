@@ -8,12 +8,15 @@ You can use Redux together with React, or with any other view library. It is tin
 
 ## Three principles of Redux
 **1. Single source of truth** 
+
 The state of the entire application is stored in an object/ state tree within a single store. The single state tree makes it easier to keep track of changes over time and debug or inspect the application.
 
 **2. State is read-only**
+
 The only way to change the state is to trigger an action. An action is a plain JS object describing the change. Just like state is the minimal representation of data, the action is the minimal representation of the change to that data. 
 
 **3. Changes are made with pure functions
+
 In order to specify how the state tree is transformed by actions, you need pure functions. Pure functions are those whose return value depends solely on the values of their arguments.
 
 
@@ -25,7 +28,7 @@ In order to specify how the state tree is transformed by actions, you need pure 
 
 ## Differences of Redux and Flux architectures
 
-                   Flux 				
+### Flux 				
 1. The Store contains state and change logic           
 2. There are multiple stores		                
 3. All the stores are disconnected and flat		
@@ -33,7 +36,7 @@ In order to specify how the state tree is transformed by actions, you need pure 
 5. React components subscribe to the store		
 6. State is mutable	
 
-		   Redux
+### Redux
 1. Store and change logic are separate
 2. There is only one store
 3. Single store with hierarchical reducers
