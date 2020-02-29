@@ -39,7 +39,7 @@
     - [[Stateless Functional Component]]
     - [[Pure Component]]
     - [[Component lifecycle]]
-    - [[Syntetic Events]]
+    - [[Synthetic Events]]
     - [[PropTypes [FILL] ]]
     - [[Redux Sagas]]
     - [[Hooks]]
