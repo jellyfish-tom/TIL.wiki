@@ -41,6 +41,7 @@
     - [[Component lifecycle]]
     - [[Synthetic Events]]
     - [[PropTypes [FILL] ]]
+    - [[Redux]]
     - [[Redux Sagas]]
     - [[Render Props]]
     - [[Hooks]]
