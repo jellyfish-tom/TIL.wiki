@@ -120,3 +120,36 @@ this.setState((state, props) => ({
 Generally whole this page is interesting, so am not copying, just read it:
 
 https://reactjs.org/docs/composition-vs-inheritance.html
+
+# Second Take
+
+### What is React Component
+Component is a small, isolated piece of code that is composable with other such pieces of code that together create UI. 
+React is a library that allows developer to create and display such components.
+
+### What is React Element
+React element is what render() method returns. That is description of what will be visible on the screen. 
+render() method basically returns React.createElement() that wraps other React.createElement() methods. 
+
+### What is JSX
+JSX is robust syntax used to efficiently write React components, without need to repeatedly call React methods to create elements.
+JSX is just an abbreviation. Syntax sugar. 
+
+### Why Immutability is important
+- Check this
+https://immerjs.github.io/immer/docs/introduction
+
+- Complex Features Become Simple
+Immutability makes complex features much easier to implement.Avoiding direct data mutation lets us keep previous versions of the game’s history intact, and reuse them later.
+
+- Detecting Changes
+Detecting changes in mutable objects is difficult because they are modified directly. This detection requires the mutable object to be compared to previous copies of itself and the entire object tree to be traversed.
+Detecting changes in immutable objects is considerably easier. If the immutable object that is being referenced is different than the previous one, then the object has changed.
+
+- Determining When to Re-Render in React
+The main benefit of immutability is that it helps you build pure components in React. Immutable data can easily determine if changes have been made which helps to determine when a component requires re-rendering.
+
+### Keys
+When a list is re-rendered, React takes each list item’s key and searches the previous list’s items for a matching key. If the current list has a key that didn’t exist before, React creates a component. If the current list is missing a key that existed in the previous list, React destroys the previous component. If two keys match, the corresponding component is moved. Keys tell React about the identity of each component which allows React to maintain state between re-renders. If a component’s key changes, the component will be destroyed and re-created with a new state.
+
+Keys do not need to be globally unique; they only need to be unique between components and their siblings.
