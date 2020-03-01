@@ -37,6 +37,6 @@ let x = 10;
 to fix
 ```javascript
 let x
-console.log(x); // Uncaught ReferenceError: x is not defined
+console.log(x); // undefined  (NO ERROR NO MORE BROTHER!)
 x = 10;
 ```
