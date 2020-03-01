@@ -15,7 +15,7 @@ The state of the entire application is stored in an object/ state tree within a 
 
 The only way to change the state is to trigger an action. An action is a plain JS object describing the change. Just like state is the minimal representation of data, the action is the minimal representation of the change to that data. 
 
-**3. Changes are made with pure functions***
+**3. Changes are made with pure functions**
 
 In order to specify how the state tree is transformed by actions, you need pure functions. Pure functions are those whose return value depends solely on the values of their arguments.
 
