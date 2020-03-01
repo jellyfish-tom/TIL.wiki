@@ -21,9 +21,10 @@ In order to specify how the state tree is transformed by actions, you need pure 
 
 
 ## Components of Redux
-- Action – It’s an object that describes what happened.
+- Action – It’s an object that describes what happened/has to happen.
 - Reducer –  It is a place to determine how the state will change.
-- Store – State/ Object tree of the entire application is saved in the Store.
+    It is a function that takes state and action as arguments and returns new state (after action application)
+- Store – State/ Object tree of the entire application is saved in the Store
 - View – Simply displays the data provided by the Store.
 
 
@@ -77,7 +78,7 @@ In a typical Redux app, there is just a single store with a single root reducing
 
 ## Differences of Redux and Flux architectures
 
-### Flux 				
+### Flux (https://redux.js.org/introduction/prior-art)			
 1. The Store contains state and change logic           
 2. There are multiple stores		                
 3. All the stores are disconnected and flat		
