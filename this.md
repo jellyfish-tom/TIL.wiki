@@ -5,7 +5,7 @@ In most cases, the value of this is determined by how a function is called.
 
 ### 1. Global Context
 In the global execution context (outside of any function), this refers to the global object whether in strict mode or not.
-In web browsers, the window object is also the global object:
+In web browsers, the window object is also the global object.
 
 ### 2. Function context
 Inside a function, the value of this depends on how the function is called.
