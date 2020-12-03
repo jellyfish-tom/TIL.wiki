@@ -10,7 +10,7 @@ Variables declared with:
     - have block scope
     - get hoisted
     - after hoisting are **NOT** assigned with value
-    - can be redeclared (another variable with same name within same scope can be declared)
+    - CAN NOT be redeclared (another variable with same name within same scope CAN NOT be declared)
     - Temporal Dead Zone applies to them
     - redeclaring with `let` something that has already been declared with `var` will fail with:
       `Uncaught SyntaxError: Identifier 'x' has already been declared`. Same the other way around - redeclaring 
