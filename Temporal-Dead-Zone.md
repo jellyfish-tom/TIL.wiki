@@ -19,7 +19,7 @@ This error is caused by the **Temporal Dead Zone** (TDZ). The TDZ exists from th
 To fix
 ```javascript
 let x
-console.log(x); // Uncaught ReferenceError: x is not defined
+console.log(x); // logs undefined
 x = 10;
 ```
 
