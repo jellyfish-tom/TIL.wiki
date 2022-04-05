@@ -51,6 +51,9 @@
     - [[Hooks]]
     - [[Lazy and Suspense]]
     - [[React VR]]
+- **React Native**
+    - [[xxx]]
+    - [[InteractionManager]]
 - **CSS/Styling**
     - [[Optimizing performance]]
     - [[CSS in JS]]
@@ -93,8 +96,6 @@
 - **Mobile/Hybrid development**
     - [[Progressive Web Apps]]
     - [[Ionic]]
-- **Angular**
-    - 
 - **RxJS**
     - [[Piping all the things]]
     - [[Debugging]]
