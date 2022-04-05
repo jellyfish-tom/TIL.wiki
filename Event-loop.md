@@ -2,6 +2,7 @@
 - https://medium.com/front-end-hacking/javascript-event-loop-explained-4cd26af121d4
 - https://hackernoon.com/understanding-js-the-event-loop-959beae3ac40
 - https://medium.com/@gaurav.pandvia/understanding-javascript-function-executions-tasks-event-loop-call-stack-more-part-1-5683dea1f5ec
+- https://bytefish.medium.com/the-execution-order-of-asynchronous-functions-in-the-event-loop-ff641dae4f09
 
 ### “How is JavaScript asynchronous and single-threaded ?”
 
@@ -57,3 +58,41 @@ main();
 Want to hack stackOverflow error in JS that occured because of too many callbacks being runned? Wrap each callback in setTimeout. Each call will go through the event table and queue instead of directly piling up on the stack. 
 
 Max call stack size is 16000 frames
+
+### Microtask / Macrotask queue
+
+```
+console.log('111')
+
+setTimeout(() => {
+  console.log('333')
+}, 0)
+
+Promise.resolve().then(() => {
+  console.log('444')
+})
+
+console.log('222')
+```
+
+There are actually two different task queues in JavaScript, namely microtask queue and macrotask queue.
+
+When the execution stack is idle, JavaScript will first execute the tasks in the micro task queue, and will not execute the tasks in the macro task queue until all the tasks in the micro task queue have been executed. In other words, the micro task queue is like a first-class citizen with a better priority; the macro task queue is like a second-class tool with a lower priority.
+
+Here are lists of macrotasks and microtasks.
+
+***MICRO:*** 
+- Promise
+- MutationObserver
+- queueMicrotask
+
+***MACRO:*** 
+- setTimeout
+- setInterval
+- setImmediate
+- requestAnimationFramexhr
+
+
+Finally, let’s talk about asnyc/await. How to understand this feature? In fact, async/await is syntactic sugar for Promise. As such it will behave the same as Promise. 
+
+
