@@ -29,6 +29,7 @@
     - [[rest vs spread]]
     - [[Symbols]]
     - [[Mobx]]
+    - [[Hidden classes]]
 - **React**
     - [[React basics]]
     - [[Virtual DOM]]
