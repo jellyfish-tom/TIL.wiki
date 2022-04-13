@@ -55,6 +55,7 @@
     - [[Disadventages]]
     - [[Native vs. Hybrid]]
     - [[Fabric]]
+    - [[Layout Model]]
     - [[AppRegistry]]
     - [[Controlled vs. Uncontrolled Components]]
     - [[InteractionManager]]
