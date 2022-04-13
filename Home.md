@@ -60,11 +60,12 @@
     - [[Bridge]]
     - [[Layout Model]]
     - [[AppRegistry]]
-    - [[[Threads]]
+    - [[Threads]]
     - [[Controlled vs. Uncontrolled Components]]
     - [[InteractionManager]]
     - [[Timers]]
     - [[Platform Targeting]]
+    - [[Lists comparison]]
 - **CSS/Styling**
     - [[Optimizing performance]]
     - [[CSS in JS]]
