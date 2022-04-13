@@ -52,6 +52,7 @@
     - [[Lazy and Suspense]]
     - [[React VR]]
 - **React Native**
+    - [[Disadventages]]
     - [[Native vs. Hybrid]]
     - [[Fabric]]
     - [[AppRegistry]]
