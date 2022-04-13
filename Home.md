@@ -61,6 +61,7 @@
     - [[[Threads]]
     - [[Controlled vs. Uncontrolled Components]]
     - [[InteractionManager]]
+    - [[Timers]]
 - **CSS/Styling**
     - [[Optimizing performance]]
     - [[CSS in JS]]
