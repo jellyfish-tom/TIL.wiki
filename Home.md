@@ -67,6 +67,7 @@
     - [[Platform Targeting]]
     - [[Lists comparison]]
     - [[Styling]]
+    - [[Async Storage]]
 - **CSS/Styling**
     - [[Optimizing performance]]
     - [[CSS in JS]]
