@@ -64,6 +64,7 @@
     - [[Controlled vs. Uncontrolled Components]]
     - [[InteractionManager]]
     - [[Timers]]
+    - [[Platform Targeting]]
 - **CSS/Styling**
     - [[Optimizing performance]]
     - [[CSS in JS]]
