@@ -53,6 +53,7 @@
     - [[React VR]]
 - **React Native**
     - [[Native vs. Hybrid]]
+    - [[Fabric]]
     - [[AppRegistry]]
     - [[Controlled vs. Uncontrolled Components]]
     - [[InteractionManager]]
