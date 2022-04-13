@@ -30,3 +30,17 @@
 </table></figure>
           </article>
         </section>
+
+
+AsyncStorage is an 
+- unencrypted, 
+- asynchronous,
+- persistent,
+- key-value 
+
+storage system that can be accessed globally on the app.
+On iOS, AsyncStorage is backed by native code that stores small values in a serialized dictionary and larger values in separate files. On Android, AsyncStorage will use either RocksDB or SQLite based on availability. AsyncStorage supports only 6 MB on Android and a limitless amount of data on iOS. If you are aiming to build a cross-platform app, **6MB is the limit.**
+The JavaScript code acts as an interface and provides clean promise-based API methods, Error objects, and non-multi functions.
+
+**The ideal place to store common data of user, app-logic and others.**
+
