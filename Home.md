@@ -52,7 +52,8 @@
     - [[Lazy and Suspense]]
     - [[React VR]]
 - **React Native**
-    - [[xxx]]
+    - [[AppRegistry]]
+    - [[Controlled vs. Uncontrolled Components]]
     - [[InteractionManager]]
 - **CSS/Styling**
     - [[Optimizing performance]]
