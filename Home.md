@@ -66,6 +66,7 @@
     - [[Timers]]
     - [[Platform Targeting]]
     - [[Lists comparison]]
+    - [[Styling]]
 - **CSS/Styling**
     - [[Optimizing performance]]
     - [[CSS in JS]]
