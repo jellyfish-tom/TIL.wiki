@@ -69,6 +69,7 @@
     - [[Lists comparison]]
     - [[Styling]]
     - [[Async Storage]]
+    - [[Performance Issues]]
 - **CSS/Styling**
     - [[Optimizing performance]]
     - [[CSS in JS]]
