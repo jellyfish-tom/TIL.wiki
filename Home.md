@@ -70,6 +70,7 @@
     - [[Styling]]
     - [[Async Storage]]
     - [[Performance Issues]]
+    - [[Optimization]]
 - **CSS/Styling**
     - [[Optimizing performance]]
     - [[CSS in JS]]
