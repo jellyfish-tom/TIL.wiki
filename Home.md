@@ -71,6 +71,7 @@
     - [[Async Storage]]
     - [[Performance Issues]]
     - [[Optimization]]
+    - [[Memory Leaks]]
 - **CSS/Styling**
     - [[Optimizing performance]]
     - [[CSS in JS]]
