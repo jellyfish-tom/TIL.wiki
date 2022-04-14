@@ -72,6 +72,7 @@
     - [[Performance Issues]]
     - [[Optimization]]
     - [[Memory Leaks]]
+    - [[Secure Storage]]
 - **CSS/Styling**
     - [[Optimizing performance]]
     - [[CSS in JS]]
