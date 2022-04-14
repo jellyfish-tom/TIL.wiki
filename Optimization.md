@@ -8,3 +8,8 @@
 - Use key attribute on list items, it helps React Native to pick which list to update when rendering a long list of data 
 - Use VirtualizedList, FlatList, and SectionList for large data sets.
 - Clear all the active timers which may lead to heavy memory leakage issues.
+
+
+ALSO
+
+https://reactnative.dev/docs/performance
