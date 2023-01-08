@@ -7,7 +7,7 @@
 ## Notes
 
 - **Javascript**
-    - https://github.com/tc39/proposals/blob/main/finished-proposals.md
+    - [FINISHED PROPOSALS LIST]: https://github.com/tc39/proposals/blob/main/finished-proposals.md
     - [[this]]
     - [[setTimeout]]
     - [[Creating an object]]
