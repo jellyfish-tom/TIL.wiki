@@ -32,6 +32,7 @@
     - [[Mobx]]
     - [[Hidden classes]]
     - [[Enumerable]]
+    - [[Object.freeze() vs Object.seal() vs Object.preventExtensions()]]
 - **React**
     - [[React basics]]
     - [[Virtual DOM]]
