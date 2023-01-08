@@ -1,4 +1,7 @@
 # Programming
+## Finished proposals list
+https://github.com/tc39/proposals/blob/main/finished-proposals.md
+
 ## Additional Sources
 
 - https://github.com/thedaviddias/Front-End-Performance-Checklist
