@@ -31,6 +31,7 @@
     - [[Symbols]]
     - [[Mobx]]
     - [[Hidden classes]]
+    - [[Enumerable]]
 - **React**
     - [[React basics]]
     - [[Virtual DOM]]
