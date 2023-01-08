@@ -1,4 +1,6 @@
-[[Source]]https://github.com/tc39/proposal-error-cause
+[SOURCES]
+- https://github.com/tc39/proposal-error-cause
+
 Allows adding `{ case: "some cause here" }` to error instance while throwing it. 
 
 As in: 
