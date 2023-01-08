@@ -33,6 +33,7 @@
     - [[Hidden classes]]
     - [[Enumerable]]
     - [[Object.freeze() vs Object.seal() vs Object.preventExtensions()]]
+    - [[AbortController]]
 - **React**
     - [[React basics]]
     - [[Virtual DOM]]
