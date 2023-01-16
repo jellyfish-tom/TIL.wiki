@@ -106,6 +106,7 @@
     - [[Progressive Web Apps]]
     - [[BSON]]
     - [[Flux architecture]]
+    - [[SSA vs SSR vs SSG]]
 - **[[fizzbuzz]]**
 - **Network**
     - [[REST]]
