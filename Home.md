@@ -37,6 +37,8 @@
     - [[Object.freeze() vs Object.seal() vs Object.preventExtensions()]]
     - [[AbortController]]
     - [[Error cause]]
+- **Typescript**
+    - [[type vs interface]]
 - **React**
     - [[React basics]]
     - [[Virtual DOM]]
