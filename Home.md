@@ -60,7 +60,7 @@
     - [[Hooks]]
     - [[Lazy and Suspense]]
     - [[React VR]]
-    - [[Optimization]]
+    - [[React Optimization]]
 - **React Native**
     - [[Engines]]
     - [[Disadventages]]
