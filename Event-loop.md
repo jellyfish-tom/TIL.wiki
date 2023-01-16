@@ -83,14 +83,18 @@ Here are lists of macrotasks and microtasks.
 
 ***MICRO:*** 
 - Promise
+- async 
 - MutationObserver
 - queueMicrotask
+- process.nextTick
 
 ***MACRO:*** 
 - setTimeout
 - setInterval
 - setImmediate
 - requestAnimationFramexhr
+
+<img width="678" alt="image" src="https://user-images.githubusercontent.com/433674/212649313-0bb899f1-1999-494e-a823-62e8c961675b.png">
 
 
 Finally, let’s talk about asnyc/await. How to understand this feature? In fact, async/await is syntactic sugar for Promise. As such it will behave the same as Promise. 
