@@ -3,6 +3,7 @@
 - https://hackernoon.com/understanding-js-the-event-loop-959beae3ac40
 - https://medium.com/@gaurav.pandvia/understanding-javascript-function-executions-tasks-event-loop-call-stack-more-part-1-5683dea1f5ec
 - https://bytefish.medium.com/the-execution-order-of-asynchronous-functions-in-the-event-loop-ff641dae4f09
+- https://www.codingninjas.com/codestudio/library/microtask-and-macrotask-in-javascript
 
 ### “How is JavaScript asynchronous and single-threaded ?”
 
