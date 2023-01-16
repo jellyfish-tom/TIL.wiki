@@ -100,6 +100,7 @@
 - **Browsers / Web dev.**
     - [[Shadow DOM]]
     - [[Cookie, LocalStorage, SessionStorage]]
+    - [[Cookies]]
     - [[feature detection vs feature inference vs UA string]]
     - [[Event loop]]
     - [[property vs attribute]]
