@@ -119,7 +119,7 @@
     - [[REST vs SOAP vs gRPC]]
     - [[webhook]]
     - [[Authentication vs Authorization]]
-    - [[OAuth]]
+    - [[OAuth2]]
 - **Methodologies**
     - [[SOLID]]
     - [[Reactive Programming]]
