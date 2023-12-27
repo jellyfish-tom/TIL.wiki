@@ -39,3 +39,7 @@ They are easy to understand and work as the action is part of the URL.
 It can be implemented in many ways as it is not well standardized.
 
 It has no flexibility for hardware architecture.
+
+### REST vs RPC
+
+<img width="737" alt="image" src="https://github.com/jellyfish-tom/TIL/assets/433674/f12e2fdc-6d1d-488c-8425-645ab95fdbfd">
