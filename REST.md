@@ -11,7 +11,7 @@ REST is all about a client-server relationship, where server-side data are made 
 
 Beyond hypermedia there are a few other constraints, such as:
 
-- REST must be stateless: **not persisting sessions between requests.**
+- REST must be stateless: **not persisting sessions between requests (each request is independent from the others, there s no temporary state being persisted between them that they would rely on)
 - Responses should declare cacheablility: helps your API scale if clients respect the rules.
 - REST focuses on uniformity: if you’re using HTTP you should utilize HTTP features whenever possible, instead of inventing conventions.
 
