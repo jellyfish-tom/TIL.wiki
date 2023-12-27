@@ -3,6 +3,14 @@
 
 ### Simple Object Access Protocol
 
+SOAP can be used by a variety of transport protocols in addition to HTTP, for example, FTP and SMTP. (A conventional pattern is to use HTTP for synchronous data exchange and SMTP or FTP for asynchronous interactions).
+
+In order to support consistency when structuring data, SOAP uses a standard XML schema (XSL) to encode XML. In addition, developers can create their own XML schemas to add custom XML elements to SOAP messages.
+
+SOAP is typically used with the Web Service Description Language ([WSDL](https://en.wikipedia.org/wiki/Web_Services_Description_Language)). The significance of using WSDL is that developers and machines can inspect a web service that supports SOAP to discover the specifics of the information exchange over the network. In addition, the WSDL describes how to structure the SOAP request and response messages that the given service supports. Discovery via WSDL simplifies programming web services using SOAP.
+
+---
+
 - messaging protocol specification for exchanging structured information in computer network
 - it uses ***XML*** Information Set for its message format, and relies on application layer protocols, most often Hypertext Transfer Protocol (HTTP) or Simple Mail Transfer Protocol (SMTP), for message negotiation and transmission.
 - it consists of three parts:
