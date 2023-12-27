@@ -114,6 +114,7 @@
 - **Web Architectures**
     - [[REST]]
     - [[SOAP]]
+    - [[RPC]]
     - [[gRPC]]
     - [[REST vs SOAP vs gRPC]]
 - **Methodologies**
