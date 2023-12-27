@@ -1,5 +1,6 @@
 [SOURCES]
 - https://en.wikipedia.org/wiki/SOAP
+- https://www.redhat.com/architect/apis-soap-rest-graphql-grpc
 
 ### Simple Object Access Protocol
 
