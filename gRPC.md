@@ -1,6 +1,8 @@
 [SOURCES]
 - https://mobilelive.medium.com/rest-vs-graphql-vs-grpc-comparing-three-modern-api-technologies-9ba58abadd82
 
+gRPC is a high-performance, open-source framework developed by Google. It enables efficient communication between services and supports various programming languages. gRPC uses the Protocol Buffers data format and provides bi-directional streaming capabilities, making it well-suited for scenarios requiring real-time updates and low-latency communication.
+
 ### High Performance and Efficiency
 gRPC provides high-performance communication thanks to its use of Protocol Buffers and binary data serialization. It offers efficient payload size and serialization/deserialization capabilities, making it faster than REST or GraphQL in certain scenarios.
 
