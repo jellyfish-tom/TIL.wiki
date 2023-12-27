@@ -24,7 +24,8 @@ REST is *not only* CRUD, but things are done through mainly CRUD-based operation
 `GET` instructs the server to transmit the data identified by the URL to the client. Data should never be modified  the server side as a result of a GET request. In this sense, a GET request is read-only.
 
 **PUT**
-A `PUT` request is used when you wish to create or update the resource identified by the URL.
+
+A `PUT` request is used when you wish to **create or update** the resource identified by the URL.
 
 **DELETE**
 
