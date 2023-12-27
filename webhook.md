@@ -19,3 +19,11 @@ The webhook can include information about what type of event it is, and a [share
 An [HMAC](https://en.wikipedia.org/wiki/HMAC) signature can be included as a HTTP header. GitHub, Stripe and Facebook use this technique.
 [Mutual TLS authentication](https://en.wikipedia.org/wiki/Mutual_authentication) can be used when the connection is established. The endpoint (the server) can then verify the client's certificate.
 The sender may choose to keep a constant list of [IP addresses](https://en.wikipedia.org/wiki/IP_address) from which requests will be sent. This is not a sufficient security measure on its own, but it is useful for when the receiving endpoint is behind a [firewall](https://en.wikipedia.org/wiki/Firewall_(computing)) or [NAT](https://en.wikipedia.org/wiki/Network_address_translation).
+
+--- 
+
+There are two ways your apps can communicate with each other to share information: polling and webhooks. As one of our customer champion's friends has explained it: polling is like knocking on your friend's door and asking if they have any sugar (aka information), but you have to go and ask for it every time you want it. Webhooks are like someone tossing a bag of sugar at your house whenever they buy some. You don't have to ask—they just automatically punt it over every time it's available.
+
+Webhooks are automated messages sent from apps when something happens. They have a message—or payload—and are sent to a unique URL—essentially the app's phone number or address. Webhooks are almost always faster than polling, and require less work on your end.
+
+They're much like SMS notifications. Say your bank sends you an SMS when you make a new purchase. You already told the bank your phone number, so they knew where to send the message. They type out "You just spent $10 at NewStore" and send it to your phone number +1-234-567-8900. Something happened at your bank, and you got a message about it. All is well.
