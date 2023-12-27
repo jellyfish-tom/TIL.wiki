@@ -1,6 +1,7 @@
 [SOURCES]
 
-https://mobilelive.medium.com/rest-vs-graphql-vs-grpc-comparing-three-modern-api-technologies-9ba58abadd82
+- https://mobilelive.medium.com/rest-vs-graphql-vs-grpc-comparing-three-modern-api-technologies-9ba58abadd82
+- https://dev.to/andreidascalu/soap-vs-rest-vs-grpc-vs-graphql-1ib6
 
 
 ### REST vs GraphQL vs gRPC: Use Cases and Considerations
