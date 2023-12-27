@@ -6,7 +6,7 @@
 
 [Remote Procedure Call (RPC)](https://www.geeksforgeeks.org/remote-procedure-call-rpc-in-operating-system/) is a methodology used for constructing distributed, client-server-based applications. It is also called a subroutine call or a function call. It is based on conventional local procedure calling so that the called procedure need not exist in the very same address space as the calling procedure executes. RPC is very well suited for a client-server interaction in which the flow of control lingers between the two. The client and server do not both execute at the same time instead the thread of execution jumps from one to another.
 
-** When making a Remote Procedure Call: **
+**When making a Remote Procedure Call:**
 
 1. The calling environment is suspended, procedure parameters are transferred across the network to the environment where the procedure is to execute, and the procedure is executed there. 
 
