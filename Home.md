@@ -111,9 +111,10 @@
     - [[Flux architecture]]
     - [[SSA vs SSR vs SSG]]
 - **[[fizzbuzz]]**
-- **Network**
+- **Web Architectures**
     - [[REST]]
     - [[SOAP]]
+    - [[gRPC]]
 - **Methodologies**
     - [[SOLID]]
     - [[Reactive Programming]]
