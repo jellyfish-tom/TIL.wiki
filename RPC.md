@@ -37,17 +37,3 @@ They are easy to understand and work as the action is part of the URL.
 It can be implemented in many ways as it is not well standardized.
 
 It has no flexibility for hardware architecture.
-
-Following is a table of differences between REST and RPC
-
-
-<p style="box-sizing: border-box; margin: 0px 0px 10px; padding: 0px; border: 0px; font-size: 17px; vertical-align: baseline; color: rgb(255, 255, 255); font-family: Nunito, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: 0.162px; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(19, 20, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="box-sizing: border-box; margin: 0px; padding: 0px; border: 0px; font-size: 17px; vertical-align: baseline;">Following is a table of differences between REST and RPC</strong></p><figure class="table" style="box-sizing: border-box; margin: 0px; padding: 0px; border: 0px; font-size: 17px; vertical-align: baseline; display: block; text-align: justify; color: rgb(255, 255, 255); font-family: Nunito, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: 0.162px; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(19, 20, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
-S.No. | REST API | RPC API
--- | -- | --
-1 | REST is resource-oriented. | RPC is action-oriented.
-2 | Supports HTTP methods GET, POST, PUT, PATCH, and DELETE. | RPC only supports GET and POST requests.
-3 | It provides flexibility for hardware architecture | no flexibility in RPC for hardware architecture
-4 | It supports hypermedia and hyperlinks | It does not supports hypermedia and hyperlinks
-5 | REST allows to specify Content-types or accept headers | Require payloads of a few data types as XML for XML-RPC.
-
-</figure>
