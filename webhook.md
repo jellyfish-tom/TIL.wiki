@@ -1,5 +1,6 @@
 [SOURCES]
 - https://en.wikipedia.org/wiki/Webhook
+- https://zapier.com/blog/what-are-webhooks/
 
 
 A webhook in [web development](https://en.wikipedia.org/wiki/Web_development) is a method of augmenting or altering the behavior of a [web page](https://en.wikipedia.org/wiki/Web_page) or [web application](https://en.wikipedia.org/wiki/Web_application) with custom [callbacks](https://en.wikipedia.org/wiki/Callback_(computer_programming)). These callbacks may be maintained, modified, and managed by third-party users and developers who may not necessarily be affiliated with the originating website or application. The term "webhook" was coined by [Jeff Lindsay](https://en.wikipedia.org/w/index.php?title=Jeff_Lindsay_(computer_programmer)&action=edit&redlink=1) in 2007 from the computer programming term [hook](https://en.wikipedia.org/wiki/Hooking).
