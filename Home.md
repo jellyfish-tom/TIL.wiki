@@ -110,6 +110,7 @@
     - [[BSON]]
     - [[Flux architecture]]
     - [[SSA vs SSR vs SSG]]
+    - [[How page gets rendered in browser]]
 - **[[fizzbuzz]]**
 - **Web Architectures**
     - [[REST]]
