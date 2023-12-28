@@ -123,6 +123,7 @@
     - [[webhook]]
     - [[Authentication vs Authorization]]
     - [[OAuth2]]
+    - [[Microservice/frontends/apps]]
 - **Methodologies**
     - [[SOLID]]
     - [[Reactive Programming]]
