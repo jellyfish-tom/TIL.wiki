@@ -111,6 +111,7 @@
     - [[Flux architecture]]
     - [[SSA vs SSR vs SSG]]
     - [[How page gets rendered in browser]]
+    - [[HTTP request lifecycle]]
 - **[[fizzbuzz]]**
 - **Web Architectures**
     - [[REST]]
