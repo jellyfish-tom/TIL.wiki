@@ -1,5 +1,6 @@
 [SOURCES]
 - https://securitytrails.com/blog/frontend-security-best-practices
+- https://www.linkedin.com/pulse/front-end-security-best-practices-safeguarding-user-ivo/
 
 Let's look at some popular front-end security issues, and how you can prevent them with the industry's best practices.
 
@@ -107,3 +108,39 @@ Exposed databases
 Dev and staging subdomains
 Old and unused digital assets
 Newly observed hostnames
+
+---
+
+## Some more info, just for you just today
+
+In today's digital landscape, front-end developers play a crucial role in ensuring the security and privacy of user data. As applications become more complex and interconnected, it is essential to implement robust security measures at the front-end to protect against vulnerabilities and potential attacks. In this article, we will explore front-end security best practices that can help safeguard user data and prevent malicious exploits.
+
+### Secure Data Transmission:
+
+One of the primary concerns in front-end security is ensuring the secure transmission of data between the client and server. Utilizing HTTPS (Hypertext Transfer Protocol Secure) instead of HTTP adds an extra layer of encryption, protecting sensitive information from interception or tampering. Implementing SSL/TLS certificates and enforcing secure communication protocols is crucial to prevent data breaches.
+
+### Input Validation and Sanitization:
+
+Front-end developers should implement strict input validation and sanitization techniques to prevent common vulnerabilities like cross-site scripting (XSS) and SQL injection attacks. Validate user inputs on both client and server sides to ensure they conform to expected formats and are free from malicious scripts or code. Sanitize user inputs to remove any potentially harmful content and protect against code injection attempts.
+
+### Cross-Site Scripting (XSS) Protection:
+
+XSS attacks occur when malicious scripts are injected into a web application, potentially compromising user data and enabling unauthorized actions. Employing measures like Content Security Policy (CSP), which restricts the execution of external scripts, and input/output sanitization can mitigate the risk of XSS attacks. Additionally, encoding user-generated content before rendering it on the page can prevent script execution.
+
+### Cross-Site Request Forgery (CSRF) Prevention:
+
+CSRF attacks involve tricking users into performing unintended actions on a web application by exploiting their authenticated sessions. To mitigate this risk, front-end developers should implement CSRF tokens, which are unique and unpredictable values tied to user sessions. These tokens validate the authenticity of requests, preventing unauthorized actions initiated by malicious entities.
+
+### Secure Authentication and Authorization:
+
+Implementing secure authentication mechanisms is vital to protect user accounts from unauthorized access. Utilize strong password policies, enforce multi-factor authentication (MFA), and securely store user credentials using hashing and salting techniques. Implement proper authorization mechanisms to ensure users can access only the resources they are authorized to, preventing privilege escalation attacks.
+
+### Content Security:
+
+Ensure that all external resources, such as scripts, stylesheets, and fonts, are sourced from trusted and validated locations. Avoid loading resources from untrusted or unknown origins, as they may contain malicious code or be manipulated to compromise user security. Regularly update and patch third-party libraries and dependencies to address security vulnerabilities.
+
+### Regular Security Audits and Testing:
+
+Conduct regular security audits and penetration testing to identify vulnerabilities and assess the overall security posture of your front-end application. Implement tools like web application firewalls (WAFs) and security scanners to detect and mitigate common security risks. Stay informed about emerging security threats and best practices by participating in relevant communities and following security-focused resources.
+
+Front-end security is a critical aspect of developing robust and trustworthy web applications. By following these best practices, front-end developers can mitigate security risks, safeguard user data, and protect against various attack vectors. Prioritizing secure data transmission, input validation, protection against XSS and CSRF attacks, secure authentication and authorization, content security, and regular security audits will fortify front-end applications, instilling user confidence and ensuring a secure digital experience for all.
