@@ -124,6 +124,7 @@
     - [[Authentication vs Authorization]]
     - [[OAuth2]]
     - [[Microservice/frontends/apps]]
+    - [[Frontend security]]
 - **Methodologies**
     - [[SOLID]]
     - [[Reactive Programming]]
