@@ -62,6 +62,7 @@
     - [[React VR]]
     - [[React Optimization]]
     - [[callback ref vs forwardRef]]
+    - [[React vs Angular]]
 - **React Native**
     - [[Engines]]
     - [[Disadventages]]
