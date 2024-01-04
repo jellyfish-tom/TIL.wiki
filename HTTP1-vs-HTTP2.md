@@ -1,5 +1,6 @@
 [SOURCES]
 - https://www.cloudflare.com/learning/performance/http2-vs-http1.1/
+- https://cheapsslsecurity.com/p/http2-vs-http1/
 
 ## Overview
 
@@ -31,3 +32,13 @@ Small files load more quickly than large ones. To speed up web performance, both
 ## What is HTTP/3?
 
 HTTP/3 is the next proposed version of the HTTP protocol. [HTTP/3](https://www.cloudflare.com/learning/performance/what-is-http3/) does not have wide adoption on the web yet, but it is growing in usage. The key difference between HTTP/3 and previous versions of the protocol is that HTTP/3 runs over [QUIC](https://www.cloudflare.com/learning/ddos/what-is-a-quic-flood/) instead of TCP. QUIC is a faster and more secure transport layer protocol that is designed for the needs of the modern Internet.
+
+## How to Implement HTTP/2 on Your Website
+
+Since using HTTP/2 is an invisible process when correctly implemented, your website may already be using it without your realization. There is an easy way to check this:
+
+Open the web developer tool on the web browser (like Firefox).
+Under the network tab, select any of the resources and check the version number under the headers tab.
+While HTTP/2 does not mandate the use of SSL, it is crucial to install an SSL certificate because the leading browsers, including Firefox and Chrome, have decided to implement HTTP/2 only over TLS (HTTPS). In order to enable HTTP/2 it is essential to get an SSL/TLS certificate and make every page on the website https.
+
+At the web server level, it could be as simple as a software update, for example, Apache began support for HTTP/2 in version 2.4.17.
