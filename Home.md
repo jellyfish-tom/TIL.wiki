@@ -113,6 +113,7 @@
     - [[SSA vs SSR vs SSG]]
     - [[How page gets rendered in browser]]
     - [[HTTP request lifecycle]]
+    - [[HTTP1 vs HTTP2]]
 - **[[fizzbuzz]]**
 - **Web Architectures**
     - [[REST]]
