@@ -23,3 +23,8 @@ This may seem similar to "micro-frontends" at first glance. Both approaches shar
 
 The most obvious benefit of building with Astro Islands is performance: the majority of your website is converted to fast, static HTML and JavaScript is only loaded for the individual components that need it. JavaScript is one of the slowest assets that you can load per-byte, so every byte counts.
 
+
+## How is it different from MicroFrontend? 
+
+The main difference between island architecture and microfrontends is that island architecture focuses on breaking down an application into separate, self-contained modules that each have their own frontend and backend (consider each component as a self-sustainable micro-app), while microfrontends focus on breaking down the frontend of an application into small, independent components that can be developed and deployed independently. 
+
