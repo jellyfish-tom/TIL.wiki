@@ -87,3 +87,29 @@ Your tech team should be able to easily detect, trace and fix errors without cau
 ## Automation. 
 
 Where possible, application testing, deployment, maintenance and support should be automated to enhance productivity, reduce mistakes and optimize costs.
+
+
+## 5 tips to choose the right architecture for your web app
+
+### Consider scalability and business agility
+
+If you have high scalability requirements and plan to experiment and work on your application in a very agile way, consider microservices architecture and serverless approaches for your application. Serverless enables seamless growth based on various cloud services and can be largely taken care of by your service provider. At the same time, microservices provide maximum flexibility when you have to deal with changing requirements, diverse technologies and integrations. High scalability and agility make these strategies very popular for building the architecture of modern web applications.
+
+### Assess your resources and timeline
+
+Limited budget, scarce development resources, and lack of expertise in-house along with tight deadlines will affect your choice of architecture. If you deal with any of these limitations, consider the easiest and most cost-effective solution for your architecture. Monolith is fast to design, develop, test, and deploy and usually (but not always) is a good fit for small projects and MVPs. However, keep in mind that monolithic applications can be harder to scale and modernize in the long term.
+
+### Evaluate cloud service options
+
+Serverless is a great approach for large-scale, data-intensive applications with high scalability requirements. And it is also a great fit for companies that want to rid themselves of troubles connected to sustaining, scaling and supporting large infrastructure and servers in-house. Cloud providers offer all the services you need including DevOps and support for managing cloud-based web applications.
+
+### Consider user experience requirements
+
+If UX is your competitive advantage, consider architecture and business logic distribution that will support fast and interactive user experiences. This is one of the reasons why SPAs and PWAs approaches are getting more popular enabling better responsivity and speed across various devices.
+
+### Add offline capabilities
+
+If your web app needs to provide a consistent uninterrupted experience despite going offline, consider the benefits of progressive web apps. PWAs combine the advantages of web and native apps, allowing offline access and improved user experiences. This is a popular choice for companies in eCommerce, travel, media, and on-demand services that target mobile audiences.
+
+As you can see, to select the right architecture for your web application, you should consider not only your tech requirements but also align with your business goals, available resources, scalability needs, and user experience needs.
+
