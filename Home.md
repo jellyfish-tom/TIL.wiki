@@ -124,6 +124,7 @@
     - [[webhook]]
     - [[Authentication vs Authorization]]
     - [[OAuth2]]
+    - [[Comparative study]]
     - [[Microservice/frontends/apps]]
     - [[Frontend security]]
     - [[Island Architecture]]
