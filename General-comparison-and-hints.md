@@ -2,6 +2,7 @@
 
 - https://www.digiteum.com/web-application-architecture/
 - https://www.clickittech.com/devops/web-application-architecture/
+- https://mobidev.biz/blog/web-application-architecture-types
 
 ## Types of web app architecture
 
