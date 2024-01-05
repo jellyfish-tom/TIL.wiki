@@ -126,6 +126,7 @@
     - [[OAuth2]]
     - [[Microservice/frontends/apps]]
     - [[Frontend security]]
+    - [[Island Architecture]]
 - **Methodologies**
     - [[SOLID]]
     - [[Reactive Programming]]
