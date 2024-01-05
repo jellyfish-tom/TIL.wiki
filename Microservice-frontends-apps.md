@@ -31,3 +31,7 @@ Use [Browser Events for communication](https://micro-frontends.org/#parent-child
 **Build a Resilient Site**
 
 Your feature should be useful, even if JavaScript failed or hasn’t executed yet. Use [Universal Rendering](https://micro-frontends.org/#server-side-rendering--universal-rendering) and Progressive Enhancement to improve perceived performance.
+
+## Comparison
+
+<img width="699" alt="image" src="https://github.com/jellyfish-tom/TIL/assets/433674/dab62e19-7e49-448b-a297-01afac44890a">
