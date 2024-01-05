@@ -72,19 +72,19 @@ There are a few web application architecture best practices and principles that 
 
 No matter how complex the structure of your web app is, it should be understandable and simple to navigate. Code should be clean and reusable.
 
-## Scalability. 
+### Scalability. 
 
 Web app as a whole and each part of a web application architecture should be able to scale according to given requirements and foreseeable business needs.
 
-## Security and reliability. 
+### Security and reliability. 
 
 Modern web architecture should be built with reliability and security requirements in mind. When designing a web app, it is vital to secure the architecture with security standards and techniques that enable resilience, data protection, reliability and consistent performance of the application.
 
-## Error traceability and effective fixing. 
+### Error traceability and effective fixing. 
 
 Your tech team should be able to easily detect, trace and fix errors without causing major failures or performance slowdown in the entire application.
 
-## Automation. 
+### Automation. 
 
 Where possible, application testing, deployment, maintenance and support should be automated to enhance productivity, reduce mistakes and optimize costs.
 
