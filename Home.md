@@ -39,6 +39,7 @@
     - [[Error cause]]
 - **Typescript**
     - [[type vs interface]]
+    - [[falsy types]]
 - **React**
     - [[React basics]]
     - [[Virtual DOM]]
