@@ -91,3 +91,43 @@ interface ITeamMember extends Array<string | number>
 const peter: ITeamMember = ['Harry', 'Dev', 24];
 const Tom: ITeamMember = ['Tom', 30, 'Manager']; //Error: Type 'number' is not assignable to type 'string'.
 ```
+
+
+## When to use types vs. interfaces
+
+Type aliases and interfaces are similar but have subtle differences, as shown in the previous section.
+
+While almost all interface features are available in types or have equivalents, one exception is declaration merging. 
+**Interfaces should generally be used when declaration merging is necessary**, such as extending an existing library or authoring a new one. Additionally, if you prefer the object-oriented inheritance style, using the extends keyword with an interface is often more readable than using the intersection with type aliases.
+
+However, many of the features in types are difficult or impossible to achieve with interfaces. For example, TypeScript provides rich features like conditional types, generic types, type guards, advanced types, and more. You can use them to build a well-constrained type system to make your app strongly typed. The interface can’t achieve this.
+
+In many cases, they can be used interchangeably depending on personal preference. But, we should use type aliases in the following use cases:
+
+- To create a new name for a primitive type
+- To define a union type, tuple type, function type, or another more complex type
+- To overload functions
+- To use mapped types, conditional types, type guards, or other advanced type features
+
+Compared with interfaces, types are more expressive. Many advanced type features are unavailable in interfaces, and those features continue to grow as TypeScript evolves.
+
+Below is an example of the advanced type feature that the interface can’t achieve.
+
+```
+type Client = {
+    name: string;
+    address: string;
+}
+type Getters<T> = {
+    [K in keyof T as `get${Capitalize<string & K>}`]:  () => T[K];
+};
+type clientType = Getters<Client>;
+// type clientType = {
+//     getName: () => string;
+//     getAddress: () => string;
+// }
+```
+
+Using mapped type, template literal types, and keyof operator, we created a type that automatically generates getter methods for any object type.
+
+In addition, many developers prefer to use types because they match the functional programming paradigm well. The rich type expression makes it easier to achieve functional composition, immutability, and other functional programming capabilities in a type-safe manner.
