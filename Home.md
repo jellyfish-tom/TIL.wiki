@@ -129,6 +129,7 @@
     - [[Microservice/frontends/apps]]
     - [[Frontend security]]
     - [[Island Architecture]]
+    - [[Design Patters]]
 - **Methodologies**
     - [[SOLID]]
     - [[Reactive Programming]]
