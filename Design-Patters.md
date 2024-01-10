@@ -1,6 +1,7 @@
 [SOURCES]
 - https://www.linkedin.com/pulse/top-essential-design-patterns-web-development-farid-teymouri/
 - https://www.patterns.dev/#patterns
+- https://betterprogramming.pub/the-3-types-of-dependency-injection-141b40d2cebc
 
 
 ## Introduction:
