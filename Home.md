@@ -39,7 +39,7 @@
     - [[Error cause]]
 - **Typescript**
     - [[type vs interface]]
-    - [[falsy types]]
+    - [[void any unknown never null undefined]]
 - **React**
     - [[React basics]]
     - [[Virtual DOM]]
