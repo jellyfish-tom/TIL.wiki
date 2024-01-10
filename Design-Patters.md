@@ -1,5 +1,6 @@
 [SOURCES]
 - https://www.linkedin.com/pulse/top-essential-design-patterns-web-development-farid-teymouri/
+- https://www.patterns.dev/#patterns
 
 
 ## Introduction:
@@ -45,3 +46,7 @@ Example: Using a dependency injection framework like Angular or Spring to inject
 
 These are just a few examples of the top essential design patterns that every web developer should be familiar with. By incorporating these patterns into your web development projects, you can improve code organization, maintainability, and scalability. Additionally, understanding these patterns will enable you to communicate effectively with other developers and leverage existing code and frameworks more efficiently.
 Remember, design patterns are tools, and their effectiveness depends on the context and problem at hand. Experiment with these patterns, explore additional patterns, and adapt them to suit your specific requirements. With a solid understanding of design patterns, you'll be well-equipped to tackle complex web development challenges and build high-quality applications. Happy coding!
+
+## Go here and learn:
+
+https://www.patterns.dev/#patterns
