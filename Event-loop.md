@@ -5,6 +5,7 @@
 - https://bytefish.medium.com/the-execution-order-of-asynchronous-functions-in-the-event-loop-ff641dae4f09
 - https://www.codingninjas.com/codestudio/library/microtask-and-macrotask-in-javascript
 - https://jakearchibald.com/2015/tasks-microtasks-queues-and-schedules/
+- https://javascript.info/event-loop
 
 ### “How is JavaScript asynchronous and single-threaded ?”
 
