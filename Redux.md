@@ -26,6 +26,9 @@ In order to specify how the state tree is transformed by actions, you need pure 
     It is a function that takes state and action as arguments and returns new state (after action application)
 - Store – State/ Object tree of the entire application is saved in the Store
 - View – Simply displays the data provided by the Store.
+- Middleware
+
+Redux middleware is a function that sits between action and reducer and can contact the dispatched action before reaching the reducer function. Popular middleware libraries which allow for side effects and asynchronous activities, there are Redux-Thunk and Redux-Saga.
 
 
 The whole state of your app is stored in an object tree inside a single store. The only way to change the state tree is to emit an action, an object describing what happened. To specify how the actions transform the state tree, you write pure reducers.
