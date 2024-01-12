@@ -40,6 +40,7 @@
 - **Typescript**
     - [[type vs interface]]
     - [[void any unknown never null undefined]]
+    - [[type guards]]
 - **React**
     - [[React basics]]
     - [[Virtual DOM]]
