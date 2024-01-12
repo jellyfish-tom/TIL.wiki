@@ -131,6 +131,8 @@
     - [[Service Oriented Architecture (SOA)]]
     - [[Event driven architecture (EDA)]]
     - [[SOA vs EDA]]
+    - [[Event Sourcing Architecture]]
+    - [[Request Driven Architecture (RESTful)]]
     - [[Microservice/frontends/apps]]
     - [[Frontend security]]
     - [[Island Architecture]]
