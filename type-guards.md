@@ -69,6 +69,8 @@ Equality narrowing checks for the value of an expression. For two variables to b
 
 ### 5. [Custom type guard with predicate](https://blog.logrocket.com/how-to-use-type-guards-typescript/#custom-typeguard-with-predicate)
 
+Creating a custom type guard is typically the post powerful option for using type guards. When you [create a custom type guard](https://www.typescriptlang.org/docs/handbook/2/narrowing.html#using-type-predicates) by writing it yourself, there are no limits to what you can check. However, if the custom type guard is written incorrectly, it can bring about a lot of errors. Therefore, precision is key.
+
 ```
   type Accessory = Necklace | bracelet;
 
