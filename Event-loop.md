@@ -95,6 +95,8 @@ Here are lists of macrotasks and microtasks.
 - queueMicrotask
 - process.nextTick
 
+In Node.js, each iteration of an event loop is called a tick. The callback passed to the process.nextTick() will be executed in the current phase of the event loop. process.nextTick() is not part of event loop though its part of asynchronous API.
+
 ***MACRO:*** 
 - setTimeout()
 - setImmediate()
