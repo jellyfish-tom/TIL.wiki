@@ -132,6 +132,7 @@
     - [[Frontend security]]
     - [[Island Architecture]]
     - [[Design Patters]]
+    - [[Event driven architecture]]
 - **Methodologies**
     - [[SOLID]]
     - [[Reactive Programming]]
