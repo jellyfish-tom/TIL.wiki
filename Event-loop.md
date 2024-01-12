@@ -6,6 +6,7 @@
 - https://www.codingninjas.com/codestudio/library/microtask-and-macrotask-in-javascript
 - https://jakearchibald.com/2015/tasks-microtasks-queues-and-schedules/
 - https://javascript.info/event-loop
+- https://medium.com/globant/what-are-micro-tasks-and-macro-tasks-in-the-event-loop-29bc0abdd445
 
 ### “How is JavaScript asynchronous and single-threaded ?”
 
