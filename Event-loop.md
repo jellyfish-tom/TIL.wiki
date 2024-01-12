@@ -96,10 +96,12 @@ Here are lists of macrotasks and microtasks.
 - process.nextTick
 
 ***MACRO:*** 
-- setTimeout
-- setInterval
-- setImmediate
-- requestAnimationFramexhr
+- setTimeout()
+- setImmediate()
+- setInterval()
+- requestAnimationFrame()
+- I/O
+- UI rendering
 
 <img width="678" alt="image" src="https://user-images.githubusercontent.com/433674/212649313-0bb899f1-1999-494e-a823-62e8c961675b.png">
 
