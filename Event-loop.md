@@ -65,6 +65,9 @@ Max call stack size is 16000 frames
 
 ### Microtask / Macrotask queue
 
+<img width="768" alt="image" src="https://github.com/jellyfish-tom/TIL/assets/433674/723e9260-13ca-4afd-bfd9-d884100bc429">
+
+
 ```
 console.log('111')
 
