@@ -128,11 +128,12 @@
     - [[Authentication vs Authorization]]
     - [[OAuth2]]
     - [[Comparative study]]
+    - [[Service Oriented Architecture (SOA)]]
+    - [[Event driven architecture (EDA)]]
     - [[Microservice/frontends/apps]]
     - [[Frontend security]]
     - [[Island Architecture]]
     - [[Design Patters]]
-    - [[Event driven architecture]]
 - **Methodologies**
     - [[SOLID]]
     - [[Reactive Programming]]
