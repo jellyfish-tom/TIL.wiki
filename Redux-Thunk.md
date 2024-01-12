@@ -1,7 +1,7 @@
 [SOURCE]
 - https://stackoverflow.com/questions/34570758/why-do-we-need-middleware-for-async-flow-in-redux/34599594#34599594
 
-The thunk is an idea in programming where a function is used to delay the evaluation and calculation of an operation inside an app.
+The thunk is an idea in programming where a function is used to delay some operation inside an app.
 
 Middleware like Redux Thunk or Redux Promise just gives you “syntax sugar” for dispatching thunks or promises, but you don’t have to use it.
 
