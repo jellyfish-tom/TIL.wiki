@@ -3,6 +3,9 @@
 
 ## What is Redux Saga
 Basically better Redux Thunk - lib to make async actions and side effects prettier and more DRY to implement.
+
+The benefit of Redux Saga compared to Redux Thunk is that you can more easily test your asynchronous data flow inside an application.
+
 ## 
 `redux-saga` is a library that aims to make application side effects (i.e. asynchronous things like data fetching and impure things like accessing the browser cache) easier to manage, more efficient to execute, easy to test, and better at handling failures.
 
