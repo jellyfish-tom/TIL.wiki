@@ -130,6 +130,7 @@
     - [[Comparative study]]
     - [[Service Oriented Architecture (SOA)]]
     - [[Event driven architecture (EDA)]]
+    - [[SOA vs EDA]]
     - [[Microservice/frontends/apps]]
     - [[Frontend security]]
     - [[Island Architecture]]
