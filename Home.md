@@ -58,6 +58,7 @@
     - [[Redux]]
     - [[Redux Saga]]
     - [[Redux Thunk]]
+    - [[Saga vs Thunk]]
     - [[Render Props]]
     - [[Hooks]]
     - [[Lazy and Suspense]]
