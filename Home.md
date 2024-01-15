@@ -134,9 +134,10 @@
     - [[Event Sourcing Architecture]]
     - [[Request Driven Architecture (RESTful)]]
     - [[Microkernel architecture]]
+    - [[Island Architecture]]
+    - [[Space Based Architecture]]
     - [[Microservice/frontends/apps]]
     - [[Frontend security]]
-    - [[Island Architecture]]
     - [[Design Patters]]
 - **Methodologies**
     - [[SOLID]]
