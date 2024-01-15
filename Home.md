@@ -133,6 +133,7 @@
     - [[SOA vs EDA]]
     - [[Event Sourcing Architecture]]
     - [[Request Driven Architecture (RESTful)]]
+    - [[Microkernel architecture]]
     - [[Microservice/frontends/apps]]
     - [[Frontend security]]
     - [[Island Architecture]]
