@@ -135,7 +135,7 @@
     - [[Request Driven Architecture (RESTful)]]
     - [[Microkernel architecture]]
     - [[Island Architecture]]
-    - [[Space Based Architecture]]
+    - [[Space Based / Cloud Architecture]]
     - [[Microservice/frontends/apps]]
     - [[Frontend security]]
     - [[Design Patters]]
