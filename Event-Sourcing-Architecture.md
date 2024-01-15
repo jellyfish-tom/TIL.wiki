@@ -3,6 +3,11 @@
 - https://medium.com/geekculture/event-sourcing-versus-event-driven-architecture-753aa5a5d0f6
 
 ## What is Event sourcing?
+
+Event Sourcing is a pattern for storing data as events in an append-only log. This simple definition misses the fact that by storing the events, you also keep the context of the events; you know an invoice was sent and for what reason from the same piece of information. In other storage patterns, the business operation context is usually lost, or sometimes stored elsewhere.
+
+An event, within the context of Event Sourcing, represents a fact that took place within your business. 
+
 In our applications, the need for persisting information is inevitable. Even in the most straightforward setup, this consists of a database where data is getting saved. In the database, the current state of data gets stored.
 
 But what if it is desired to track as well the complete series of actions taken of that data? The event sourcing pattern fills in this need. With event sourcing, data changes are getting saved in domain events. These events are held in the chronological order of occurrence. These events can be replayed to get to the current state of the data.
