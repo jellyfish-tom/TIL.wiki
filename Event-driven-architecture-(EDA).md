@@ -66,3 +66,27 @@ Event-driven architectures are ideal for improving agility and moving quickly. T
 • Your event flow tracking. The indirection introduced by an event-driven architecture allows for dynamic tracking via monitoring services, but not static tracking via code analysis. 
 
 • The data in your event source. If you need to rebuild state, your event source should be deduplicated and ordered.
+
+
+
+PROS: 
+
+- Are easily adaptable to complex, often chaotic environments
+- Scale easily
+- Are easily extendable when new event types appear
+
+CONS:
+
+- [Testing can be complex](https://content.microfocus.com/ai-test-automation-tb/ai-test-automation-examples&utm_source=techbeacon&utm_medium=referral&utm_campaign=7014J000000dVOkQAM) if the modules can affect each other. While individual modules can be tested independently, the interactions between them can only be tested in a fully functioning system.
+
+- Error handling can be difficult to structure, especially when several modules must handle the same events.
+- When modules fail, the central unit must have a backup plan.
+- Messaging overhead can slow down processing speed, especially when the central unit must buffer messages that arrive in bursts.
+- Developing a systemwide data structure for events can be complex when the events have very different needs.
+- Maintaining a transaction-based mechanism for consistency is difficult because the modules are so decoupled and independent.
+
+Best for:
+
+- Asynchronous systems with asynchronous data flow
+- Applications where the individual data blocks interact with only a few of the many modules
+- User interfaces
