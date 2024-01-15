@@ -69,13 +69,13 @@ Event-driven architectures are ideal for improving agility and moving quickly. T
 
 
 
-PROS: 
+## Pros: 
 
 - Are easily adaptable to complex, often chaotic environments
 - Scale easily
 - Are easily extendable when new event types appear
 
-CONS:
+## Cons:
 
 - [Testing can be complex](https://content.microfocus.com/ai-test-automation-tb/ai-test-automation-examples&utm_source=techbeacon&utm_medium=referral&utm_campaign=7014J000000dVOkQAM) if the modules can affect each other. While individual modules can be tested independently, the interactions between them can only be tested in a fully functioning system.
 
@@ -85,7 +85,7 @@ CONS:
 - Developing a systemwide data structure for events can be complex when the events have very different needs.
 - Maintaining a transaction-based mechanism for consistency is difficult because the modules are so decoupled and independent.
 
-Best for:
+## Best for:
 
 - Asynchronous systems with asynchronous data flow
 - Applications where the individual data blocks interact with only a few of the many modules
