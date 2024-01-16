@@ -143,6 +143,7 @@
 - **Methodologies**
     - [[SOLID]]
     - [[Reactive Programming]]
+    - [[Software Development Lifecycle (SDLC)]]
 - **Databases**
     - [[NoSQL and NoSQL Data Modeling]]
     - [[Firebase]]
