@@ -2,6 +2,8 @@
 - https://www.linkedin.com/pulse/top-essential-design-patterns-web-development-farid-teymouri/
 - https://www.patterns.dev/#patterns
 - https://betterprogramming.pub/the-3-types-of-dependency-injection-141b40d2cebc
+- https://www.patterns.dev/#patterns
+- https://www.geeksforgeeks.org/software-design-patterns/
 
 
 ## Introduction:
@@ -51,3 +53,4 @@ Remember, design patterns are tools, and their effectiveness depends on the cont
 ## Go here and learn:
 
 https://www.patterns.dev/#patterns
+https://www.geeksforgeeks.org/software-design-patterns/
