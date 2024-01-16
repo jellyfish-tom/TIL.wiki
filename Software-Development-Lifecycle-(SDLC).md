@@ -84,7 +84,7 @@ The agile model arranges the SDLC phases into several development cycles. The te
 
 Rapid development cycles help teams identify and address issues in complex projects early on and before they become significant problems. They can also engage customers and stakeholders to obtain feedback throughout the project lifecycle. However, overreliance on customer feedback could lead to excessive scope changes or end the project midway.
 
-### How does SDLC address security?
+## How does SDLC address security?
 
 In traditional software development, security testing was a separate process from the software development lifecycle (SDLC). The security team discovered security flaws only after they had built the software. This led to a high number of bugs that remained hidden as well as increased security risks.
 
