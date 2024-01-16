@@ -15,6 +15,12 @@ An event-driven architecture (EDA) uses events to trigger and communicate betwee
 A producer publishes an event to the router, which filters and pushes the events to consumers. 
 Producer services and consumer services are decoupled, which allows them to be scaled, updated, and deployed independently.
 
+The key features of event-based architecture include 
+
+1. asynchronous communication, 
+2. event-driven workflows, 
+3. eventual consistency.
+
 ## Benefits of an event-driven architecture
 
 ### 1. Scale and fail independently
