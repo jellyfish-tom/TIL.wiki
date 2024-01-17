@@ -1,5 +1,6 @@
 [SOURCES]
 - https://www.softwaretestinghelp.com/types-of-software-testing/
+- https://www.perfecto.io/resources/types-of-testing
 
 Different Types of Software Testing
 Given below is the list of some common types of Software Testing:
