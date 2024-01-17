@@ -43,14 +43,15 @@ Your feature should be useful, even if JavaScript failed or hasn’t executed ye
 <img width="699" alt="image" src="https://github.com/jellyfish-tom/TIL/assets/433674/dab62e19-7e49-448b-a297-01afac44890a">
 
 
-### Problems with Microfrontends
+## Problems with Microfrontends
 
 https://blog.stackademic.com/the-problem-with-micro-frontends-32c6b9597ba7
 
-### Communicating betweeen microfrontends
+## Communicating beetween Microfrontends
 
 https://dev.to/luistak/cross-micro-frontends-communication-30m3
 
-- Best Solution (17.01.2024)
-> - https://github.com/luistak/windowed-observable?tab=readme-ov-file
-> - https://github.com/luistak/windowed-observable/blob/master/packages/react/README.md
+### Best Solution (17.01.2024)
+
+https://github.com/luistak/windowed-observable?tab=readme-ov-file
+https://github.com/luistak/windowed-observable/blob/master/packages/react/README.md
