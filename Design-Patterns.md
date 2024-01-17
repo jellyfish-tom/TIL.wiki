@@ -16,6 +16,56 @@ Design patterns are tried-and-tested solutions to common software design problem
 - **structural** patterns with object composition
 - **behavioral** patterns with object collaboration and responsibility.
 
+### Creational Design Patterns
+
+[Factory Method Design Pattern](https://www.geeksforgeeks.org/factory-method-for-designing-pattern/)
+
+[Abstract Factory Method Design Pattern](https://www.geeksforgeeks.org/abstract-factory-pattern/)
+
+[Singleton Method Design Pattern](https://www.geeksforgeeks.org/singleton-design-pattern-introduction/)
+
+[Prototype Method Design Pattern](https://www.geeksforgeeks.org/prototype-design-pattern/)
+
+[Builder Method Design Pattern](https://www.geeksforgeeks.org/builder-design-pattern/)
+
+### Structural Design Patterns
+[Adapter Method Design Patterns](https://www.geeksforgeeks.org/adapter-pattern/)
+
+[Bridge Method Design Patterns](https://www.geeksforgeeks.org/bridge-design-pattern/)
+
+[Composite Method Design Patterns](https://www.geeksforgeeks.org/composite-design-pattern/)
+
+[Decorator Method Design Patterns](https://www.geeksforgeeks.org/decorator-pattern/)
+
+[Facade Method Design Patterns](https://www.geeksforgeeks.org/facade-design-pattern-introduction/)
+
+[Flyweight Method Design Patterns](https://www.geeksforgeeks.org/flyweight-design-pattern/)
+
+[Proxy Method Design Patterns](https://www.geeksforgeeks.org/proxy-design-pattern/)
+
+### Behavioral Design Patterns
+
+[Chain Of Responsibility Method Design Pattern](https://www.geeksforgeeks.org/chain-responsibility-design-pattern/)
+
+[Command Method Design Pattern](https://www.geeksforgeeks.org/command-pattern/)
+
+[Interpreter Method Design Patterns](https://www.geeksforgeeks.org/interpreter-design-pattern/)
+
+[Mediator Method Design Pattern](https://www.geeksforgeeks.org/mediator-design-pattern/)
+
+[Memento Method Design Patterns](https://www.geeksforgeeks.org/memento-design-pattern/)
+
+[Observer Method Design Pattern](https://www.geeksforgeeks.org/observer-pattern-set-1-introduction/)
+
+[State Method Design Pattern](https://www.geeksforgeeks.org/state-design-pattern/)
+
+[Strategy Method Design Pattern](https://www.geeksforgeeks.org/strategy-pattern-set-1/)
+
+[Template Method Design Pattern](https://www.geeksforgeeks.org/template-method-design-pattern/)
+
+[Visitor Method Design Pattern](https://www.geeksforgeeks.org/visitor-design-pattern/)
+
+
 ## Model-View-Controller (MVC) Pattern:
 
 The MVC pattern separates an application into three interconnected components: the Model, the View, and the Controller. This pattern promotes separation of concerns and improves code organization. The Model represents the application data and logic, the View handles the presentation layer, and the Controller manages the communication between the Model and the View.
@@ -59,4 +109,5 @@ Remember, design patterns are tools, and their effectiveness depends on the cont
 ## Go here and learn:
 
 https://www.patterns.dev/#patterns
+
 https://www.geeksforgeeks.org/software-design-patterns/
