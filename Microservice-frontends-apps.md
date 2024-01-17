@@ -50,3 +50,7 @@ https://blog.stackademic.com/the-problem-with-micro-frontends-32c6b9597ba7
 ### Communicating betweeen microfrontends
 
 https://dev.to/luistak/cross-micro-frontends-communication-30m3
+
+- Best Solution (17.01.2024)
+> - https://github.com/luistak/windowed-observable?tab=readme-ov-file
+> - https://github.com/luistak/windowed-observable/blob/master/packages/react/README.md
