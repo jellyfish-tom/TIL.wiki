@@ -91,11 +91,12 @@
 - **CSS/Styling**
     - [[Optimizing performance]]
     - [[CSS in JS]]
-- **App performace**
+- **App performance**
     - [[Progressive Enhancement]]
     - [[Graceful Degradation]]
     - [[SPA more SEO friendly]]
     - [[Testing Code]]
+    - [[Code quality metrics]]
 - **HTML**
     - [[DOCTYPE]]
     - [[data-* attributes]]
