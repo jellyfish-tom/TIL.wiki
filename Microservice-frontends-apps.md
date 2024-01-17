@@ -46,3 +46,7 @@ Your feature should be useful, even if JavaScript failed or hasn’t executed ye
 ### Problems with Microfrontends
 
 https://blog.stackademic.com/the-problem-with-micro-frontends-32c6b9597ba7
+
+### Communicating betweeen microfrontends
+
+https://dev.to/luistak/cross-micro-frontends-communication-30m3
