@@ -139,7 +139,7 @@
     - [[Materialized View Architecture]]
     - [[Microservice/frontends/apps]]
     - [[Frontend security]]
-    - [[Design Patters]]
+    - [[Design Patterns]]
 - **Methodologies**
     - [[SOLID]]
     - [[Reactive Programming]]
