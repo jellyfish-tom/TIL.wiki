@@ -10,6 +10,12 @@
 
 Design patterns are tried-and-tested solutions to common software design problems. They provide developers with a structured approach to building robust, scalable, and maintainable web applications. In this article, we will explore some of the top essential design patterns that every web developer should be familiar with. Understanding and implementing these patterns will greatly enhance your development skills and help you create well-structured and efficient web applications.
 
+## Common types of design patterns:
+
+- **creational** patterns deal with object creation 
+- **structural** patterns with object composition
+- **behavioral** patterns with object collaboration and responsibility.
+
 ## Model-View-Controller (MVC) Pattern:
 
 The MVC pattern separates an application into three interconnected components: the Model, the View, and the Controller. This pattern promotes separation of concerns and improves code organization. The Model represents the application data and logic, the View handles the presentation layer, and the Controller manages the communication between the Model and the View.
