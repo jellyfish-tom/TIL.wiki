@@ -3,6 +3,7 @@
 - https://micro-frontends.org/
 - https://martinfowler.com/articles/micro-frontends.html
 - https://www.trendmicro.com/en_nz/devops/21/h/micro-frontend-guide-technical-integrations.html
+- https://blog.stackademic.com/the-problem-with-micro-frontends-32c6b9597ba7
 
 ### What is microservice
 
@@ -40,3 +41,8 @@ Your feature should be useful, even if JavaScript failed or hasn’t executed ye
 ## Comparison
 
 <img width="699" alt="image" src="https://github.com/jellyfish-tom/TIL/assets/433674/dab62e19-7e49-448b-a297-01afac44890a">
+
+
+### Problems with Microfrontends
+
+https://blog.stackademic.com/the-problem-with-micro-frontends-32c6b9597ba7
