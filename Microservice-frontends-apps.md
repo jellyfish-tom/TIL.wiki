@@ -43,9 +43,25 @@ Your feature should be useful, even if JavaScript failed or hasn’t executed ye
 <img width="699" alt="image" src="https://github.com/jellyfish-tom/TIL/assets/433674/dab62e19-7e49-448b-a297-01afac44890a">
 
 
-## Problems with Microfrontends
+## Problems with Microfrontends/microservices
 
 https://blog.stackademic.com/the-problem-with-micro-frontends-32c6b9597ba7
+
+https://levelup.gitconnected.com/microservices-the-million-dollar-mistake-your-company-is-making-c50eb428f732
+
+1. High cost of infrastructure needed 
+2. Oftentimes creation of separate DevOps team, which is contrary to what organizational structure should be when implementing microservices architecture (DevOps operator per team is better as it s more decentralized, agile and selforganized)
+3. In bigger organizations decision-makers tend to enforce strict regulations on tech stacks, deployment pipelines, and other processes, creating an antithetical environment where the spirit of microservices suffocates.
+
+It’s crucial to recognize that implementing microservices isn’t just about breaking down a monolith application into smaller, manageable services. It’s about understanding the readiness of your organization, the flexibility of your infrastructure, and the willingness of your people to adapt.
+
+## Conways Law
+
+Conway’s Law.
+
+Named after computer programmer Melvin Conway, this law suggests that the structure of a software system will reflect the social structure of the organization that produced it. Now, if you take a moment to visualize the organizational structure of a typical large enterprise, you’re likely to picture an intricate web of interconnected departments and teams, governed by a top-down hierarchy.
+
+So, when such an organization tries to implement microservices — an architectural style that thrives on decentralized, small, cross-functional teams — it’s like trying to fit a square peg into a round hole. The centralization and tightly-coupled interdependencies that typify large enterprises run contrary to the philosophy of microservices.
 
 ## Communicating beetween Microfrontends
 
@@ -54,4 +70,5 @@ https://dev.to/luistak/cross-micro-frontends-communication-30m3
 ### Best Solution (17.01.2024)
 
 https://github.com/luistak/windowed-observable?tab=readme-ov-file
+
 https://github.com/luistak/windowed-observable/blob/master/packages/react/README.md
