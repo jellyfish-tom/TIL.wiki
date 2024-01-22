@@ -104,6 +104,7 @@
     - [[Script, Script defer, Script async]]
 - **Browsers / Web dev.**
     - [[CORS (Cross Origin Resource Sharing)]]
+    - [[JWT (JSON Web Token)]]
     - [[Shadow DOM]]
     - [[Cookie, LocalStorage, SessionStorage]]
     - [[Cookies]]
