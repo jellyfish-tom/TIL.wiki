@@ -103,6 +103,7 @@
     - [[Serving multilang. page]]
     - [[Script, Script defer, Script async]]
 - **Browsers / Web dev.**
+    - [[CORS (Cross Origin Request Security)]]
     - [[Shadow DOM]]
     - [[Cookie, LocalStorage, SessionStorage]]
     - [[Cookies]]
