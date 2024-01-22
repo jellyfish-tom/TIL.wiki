@@ -105,6 +105,7 @@
 - **Browsers / Web dev.**
     - [[CORS (Cross Origin Resource Sharing)]]
     - [[JWT (JSON Web Token)]]
+    - [[Frontend Security Attacks]]
     - [[Shadow DOM]]
     - [[Cookie, LocalStorage, SessionStorage]]
     - [[Cookies]]
