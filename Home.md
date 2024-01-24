@@ -10,6 +10,7 @@
     - [FINISHED PROPOSALS LIST] https://github.com/tc39/proposals/blob/main/finished-proposals.md
     - [[this]]
     - [[setTimeout]]
+    - [[Promise]]
     - [[async/await]]
     - [[Creating an object]]
     - [[Native vs Host vs User-defined objects]]
