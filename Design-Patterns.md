@@ -4,6 +4,7 @@
 - https://betterprogramming.pub/the-3-types-of-dependency-injection-141b40d2cebc
 - https://www.patterns.dev/#patterns
 - https://www.geeksforgeeks.org/software-design-patterns/
+- https://javascript.plainenglish.io/essential-javascript-design-patterns-3850a85b37ed
 
 
 ## Introduction:
