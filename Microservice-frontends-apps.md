@@ -4,6 +4,7 @@
 - https://martinfowler.com/articles/micro-frontends.html
 - https://www.trendmicro.com/en_nz/devops/21/h/micro-frontend-guide-technical-integrations.html
 - https://blog.stackademic.com/the-problem-with-micro-frontends-32c6b9597ba7
+- https://levelup.gitconnected.com/microservices-are-they-good-or-bad-the-truth-is-it-depends-d648811d5ac8
 
 ### What is microservice
 
