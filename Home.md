@@ -142,6 +142,7 @@
     - [[Space Based / Cloud Architecture]]  
     - [[Materialized View Architecture]]
     - [[Microservice/frontends/apps]]
+    - [[Monorepo]]
     - [[Frontend security]]
     - [[Design Patterns]]
 - **Methodologies**
