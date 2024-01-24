@@ -145,6 +145,7 @@
     - [[Monorepo]]
     - [[Frontend security]]
     - [[Design Patterns]]
+    - [[S.O.L.I.D]]
 - **Methodologies**
     - [[SOLID]]
     - [[Reactive Programming]]
