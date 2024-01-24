@@ -121,6 +121,7 @@
     - [[How page gets rendered in browser]]
     - [[HTTP request lifecycle]]
     - [[HTTP1 vs HTTP2]]
+    - [[Webpack Module Federation]]
 - **[[fizzbuzz]]**
 - **Web Architectures**
     - [[REST]]
