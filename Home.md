@@ -118,7 +118,7 @@
     - [[Progressive Web Apps]]
     - [[BSON]]
     - [[Flux architecture]]
-    - [[SSA vs SSR vs SSG]]
+    - [[SPA vs SSR vs SSG]]
     - [[How page gets rendered in browser]]
     - [[HTTP request lifecycle]]
     - [[HTTP1 vs HTTP2]]
