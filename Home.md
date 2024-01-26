@@ -4,6 +4,12 @@
 - https://github.com/thedaviddias/Front-End-Performance-Checklist
 - https://github.com/h5bp/Front-end-Developer-Interview-Questions
 
+## Coding challenges platforms
+
+- https://www.algochurn.com/
+- https://bigfrontend.dev/
+- https://www.hackerrank.com/
+
 ## Notes
 
 - **Javascript**
