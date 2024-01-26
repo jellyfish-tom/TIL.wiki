@@ -154,6 +154,7 @@
     - [[Frontend security]]
     - [[Design Patterns]]
     - [[S.O.L.I.D]]
+    - [[CI/CD]]
 - **Methodologies**
     - [[SOLID]]
     - [[Reactive Programming]]
