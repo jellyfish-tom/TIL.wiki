@@ -26,6 +26,8 @@ REST is *not only* CRUD, but things are done through mainly CRUD-based operation
 **PUT**
 
 A `PUT` request is used when you wish to **create or update** the resource identified by the URL. PUT modifies entire resource.
+Sending a PUT request will update or replace existing data on the server. 
+Sending a POST request, on the other hand, will create new data on the server, but it will not modify any existing data.
 
 **DELETE**
 
