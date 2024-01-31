@@ -25,7 +25,7 @@ REST is *not only* CRUD, but things are done through mainly CRUD-based operation
 
 **PUT**
 
-A `PUT` request is used when you wish to **create or update** the resource identified by the URL.
+A `PUT` request is used when you wish to **create or update** the resource identified by the URL. PUT modifies entire resource.
 
 **DELETE**
 
@@ -39,6 +39,8 @@ In simple words it mostly is used to *create* entities on the server.
 **PATCH**
 
 `PATCH` method is a request method supported by the HTTP protocol for making partial changes to an existing resource. The PATCH method provides an entity containing a list of changes to be applied to the resource requested using the HTTP URI. The list of changes are supplied in the form of a PATCH document.
+
+**PATCH applies only partial modification to a resource, unlike POST and PUT, which modify the entire resource**
 
 **OPTIONS**
 
