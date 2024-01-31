@@ -126,6 +126,7 @@
     - [[Flux architecture]]
     - [[SPA vs SSR vs SSG]]
     - [[How page gets rendered in browser]]
+    - [[HTTP response status codes]]
     - [[HTTP request lifecycle]]
     - [[HTTP1 vs HTTP2]]
     - [[Webpack Module Federation]]
